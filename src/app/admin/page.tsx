@@ -34,10 +34,10 @@ export default function Admin() {
   ] as const;
   return (
     <div className="mx-auto max-w-7xl px-4 py-12">
-      <div className="hero-band hero-band-violet"><p className="eyebrow-rule text-xs font-bold uppercase tracking-[0.24em] text-[#f0cf7e]">CMS</p><h1 className="font-display text-5xl md:text-6xl mt-4">Admin Dashboard</h1><p className="mt-4 text-[#f7f1e3]/85">24 modules, real content counts, editorial workflow. Read-only until database and auth are configured.</p></div>
+      <div className="hero-band hero-band-violet"><p className="eyebrow-rule text-xs font-bold uppercase tracking-[0.24em] text-[#E3C888]">CMS</p><h1 className="font-display text-5xl md:text-6xl mt-4">Admin Dashboard</h1><p className="mt-4 text-[#F4EEE1]/85">24 modules, real content counts, editorial workflow. Read-only until database and auth are configured.</p></div>
       <div className="card p-6 mt-8 border-amber-300/40">
         <h2 className="font-semibold text-amber-200">Read-only until configured</h2>
-        <p className="text-sm text-[#f7f1e3]/80 mt-2 leading-relaxed">
+        <p className="text-sm text-[#F4EEE1]/80 mt-2 leading-relaxed">
           This dashboard shows real content counts from the structured content layer. Editing, accounts and
           persistence switch on when DATABASE_URL and admin auth are configured (see db/schema.sql and
           docs/CMS.md). Nothing here pretends to save.
@@ -51,8 +51,8 @@ export default function Admin() {
           [discoveries.length, "Discoveries"],
         ].map(([n, label]) => (
           <div key={label} className="card p-5 text-center">
-            <dd className="font-display text-3xl text-[#f0cf7e]">{n}</dd>
-            <dt className="text-xs uppercase tracking-wider text-[#f7f1e3]/60 mt-1">{label}</dt>
+            <dd className="font-display text-3xl text-[#E3C888]">{n}</dd>
+            <dt className="text-xs uppercase tracking-wider text-[#F4EEE1]/78 mt-1">{label}</dt>
           </div>
         ))}
       </dl>
@@ -62,13 +62,13 @@ export default function Admin() {
           <article key={name} className="card p-5">
             <div className="flex items-baseline justify-between">
               <h3 className="font-display text-xl">{name}</h3>
-              <span className="chip text-[#f0cf7e]">{count}</span>
+              <span className="chip text-[#E3C888]">{count}</span>
             </div>
-            <p className="text-sm text-[#f7f1e3]/70 mt-2">{desc}</p>
+            <p className="text-sm text-[#F4EEE1]/82 mt-2">{desc}</p>
           </article>
         ))}
       </div>
-      <p className="text-xs text-[#f7f1e3]/50 mt-10">{site.name} admin. Content source: src/lib/data/*.json. Schema: db/schema.sql. Editorial workflow: Research, Source Verification, Draft, Historical Review, Editorial Review, SEO and Accessibility, Approval, Publication, Fact Checking.</p>
+      <p className="text-xs text-[#F4EEE1]/78 mt-10">{site.name} admin. Content source: src/lib/data/*.json. Schema: db/schema.sql. Editorial workflow: Research, Source Verification, Draft, Historical Review, Editorial Review, SEO and Accessibility, Approval, Publication, Fact Checking.</p>
     </div>
   );
 }

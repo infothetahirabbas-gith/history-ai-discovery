@@ -4,6 +4,7 @@ export const site = {
   name: "History / AI Discovery",
   headline: "Discover the Past. Understand the Present. Explore What Comes Next.",
   tagline: "Your Gateway to the Entire Story of Human History",
+  brandTagline: "Discover the Past. Understand the Present.",
   description:
     "A digital museum, premium publication, interactive atlas, research library and AI knowledge engine for the entire story of human history: civilizations, events, people, wars, places, archaeology, discoveries, mysteries and primary sources, with evidence labelled on every claim.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://history-ai-discovery.vercel.app",

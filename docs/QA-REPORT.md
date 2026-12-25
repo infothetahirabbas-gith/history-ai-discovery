@@ -22,3 +22,15 @@ broken internal links 0, images missing alt 0. Code published to GitHub repo
 infothetahirabbas-gith/history-ai-discovery on main (60 source files:
 52 text files in the snapshot push plus 8 binary public assets uploaded
 earlier, commit ed5dbd2).
+
+Branding/colors/UI-UX v2 QA (26 Dec 2026): production build passes,
+338 HTML pages, unique titles 337 (404 shares home title), broken internal
+links 0, em dash 0, images missing alt 0, single H1 everywhere. Contrast
+spot-checks (computed WCAG ratios): parchment on ink 16.72:1, muted text
+11.34:1, gold bright on ink 11.86:1, ink on gold button 7.61:1, dark text
+on cream 15.17:1, all AA. Responsive method: no headless browser in this
+environment, so fixed-width and overflow audit over the source plus
+breakpoint review (mobile wordmark wraps, mega menu capped at 92vw,
+assistant input min-width removed below sm, compare table scrolls in its
+own container, body overflow-x clip). Live verification recorded in the
+delivery report after production deploy and plain-URL checks.

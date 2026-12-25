@@ -65,3 +65,27 @@ integration limit) and added to the Muse GitHub App selected repositories
 (commit ed5dbd2); the remaining 52 text source files (new design included)
 are published to main in the snapshot push that carries this file, for
 60 source files total on main plus the initial README commit history.
+
+## Branding, colors and UI/UX perfection v2 (26 Dec 2026, Tahir correction)
+Tahir rejected the v1 branding and colors. Decisive second overhaul:
+- Branding: original H monogram formed by classical columns with capitals
+  and bases, timeline arc with era ticks, artefact ring; wordmark lockup
+  "History / AI Discovery" with tagline "Discover the Past. Understand the
+  Present." in header and footer; full favicon set, logo and OG image
+  regenerated in the new identity, manifest theme #0B0E13.
+- Colors: one cohesive luxury system replacing multi-accent sections:
+  ink charcoal-navy #0B0E13, antique gold #C6A15B single primary accent,
+  parchment cream #F4EEE1 surfaces, heritage teal #3E7C74 sparingly,
+  rust #A85B38 only for wars. Semantic tokens in globals.css. Contrast
+  spot-checks all WCAG AA (parchment on ink 16.72:1, muted 11.34:1,
+  gold bright on ink 11.86:1, ink on gold button 7.61:1, dark on cream
+  15.17:1).
+- UI/UX: header hierarchy with search pill and Ask History AI CTA, sticky
+  scroll shadow, tidy mega menus with featured tile, hero brand eyebrow,
+  search suggestions, era ribbon, stat chips; consistent museum cards with
+  visual monogram panel, whole-card link, hover lift; 44px touch targets,
+  labelled inputs with focus rings, empty states with next action, skip
+  link, breadcrumbs, tables, reduced-motion support, mobile wordmark wraps
+  so 360px has no horizontal overflow.
+- Content, URLs, counts, SEO and evidence labels unchanged: 338 pages,
+  sitemap 335, QA broken links 0, em dash 0, alt missing 0, single H1.
