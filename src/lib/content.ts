@@ -1,5 +1,6 @@
 import articlesAJson from "./data/articles-a.json";
 import articlesBJson from "./data/articles-b.json";
+import articlesDaily20261230Json from "./data/articles-daily-2026-12-30.json";
 import civilizationsJson from "./data/civilizations.json";
 import civilizationsExtraJson from "./data/civilizations-extra.json";
 import discoveriesJson from "./data/discoveries.json";
@@ -18,6 +19,9 @@ export type Article = {
   era: string; region: string;
   sections: { heading: string; paragraphs: string[] }[];
   faqs: { q: string; a: string }[]; keyTakeaways: string[];
+  datePublished?: string;
+  thumbnail?: { src: string; alt: string };
+  sources?: { label: string; url: string }[];
 };
 export type Civilization = {
   slug: string; name: string; region: string; period: string;
@@ -61,7 +65,7 @@ export type TodayEntry = {
   title: string; type: string; summary: string;
 };
 
-export const articles = [...(articlesAJson as Article[]), ...(articlesBJson as Article[])];
+export const articles = [...(articlesDaily20261230Json as Article[]), ...(articlesAJson as Article[]), ...(articlesBJson as Article[])];
 export const civilizations = [...(civilizationsJson as Civilization[]), ...(civilizationsExtraJson as Civilization[])];
 export const discoveries = discoveriesJson as Discovery[];
 export const timeline = (timelineJson as TimelineEvent[]).slice().sort((a, b) => a.year - b.year);

@@ -34,7 +34,12 @@ export function ArticleCard({ a }: { a: Article }) {
   const cat = categoryLabel[a.category] || { name: a.category, href: "/articles/" };
   return (
     <article className="card p-5 flex flex-col gap-3">
-      <CardVisual letter={a.title.charAt(0)} meta={a.era} />
+      {a.thumbnail ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={a.thumbnail.src} alt={a.thumbnail.alt} width={1200} height={630} loading="lazy" className="w-full h-auto rounded-lg border border-[#C6A15B]/30" />
+      ) : (
+        <CardVisual letter={a.title.charAt(0)} meta={a.era} />
+      )}
       <div className="flex flex-wrap gap-2 text-[11px] uppercase tracking-wider text-[#E3C888]">
         <Link href={cat.href}>{cat.name}</Link><span aria-hidden="true">|</span>
         <span>{a.era}</span><span aria-hidden="true">|</span><span>{a.readMins} min read</span>

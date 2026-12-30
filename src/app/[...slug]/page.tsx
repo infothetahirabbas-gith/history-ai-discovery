@@ -118,6 +118,10 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
         </div>
         <h1 className="font-display text-4xl md:text-5xl leading-tight mt-4">{art.title}</h1>
         <p className="mt-5 text-lg text-[#F4EEE1]/85 leading-relaxed">{art.dek}</p>
+        {art.thumbnail && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={art.thumbnail.src} alt={art.thumbnail.alt} width={1200} height={630} className="mt-7 w-full h-auto rounded-xl border border-[#C6A15B]/35" />
+        )}
         <div className="flex flex-wrap items-center gap-3 mt-6">
           <BookmarkButton href={`/articles/${art.slug}/`} title={art.title} type="Article" />
           <span className="text-xs text-[#F4EEE1]/78">Editorial team | Last updated {site.lastUpdated}</span>
@@ -143,11 +147,21 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
         </div>
         <h2 className="font-display text-3xl mt-12 mb-5">Questions, answered</h2>
         <FaqBlock faqs={art.faqs} />
-        <p className="text-xs text-[#F4EEE1]/78 mt-8">
-          References: this article summarises the settled scholarly consensus on its topic. Primary source
-          records are catalogued in the <Link className="underline" href="/research-library/">Research Library</Link>;
-          disputed points are hedged in the text. No citations are invented.
-        </p>
+        <div className="card p-6 mt-8">
+          <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-[#C6A15B]">Sources and further reading</h2>
+          {art.sources && art.sources.length > 0 ? (
+            <ul className="mt-3 grid gap-2 text-sm">
+              {art.sources.map((src) => (
+                <li key={src.url}><a className="underline hover:text-[#E3C888]" href={src.url} target="_blank" rel="noopener noreferrer">{src.label}</a></li>
+              ))}
+            </ul>
+          ) : null}
+          <p className="text-xs text-[#F4EEE1]/78 mt-3">
+            This article summarises the settled scholarly consensus on its topic. Primary source
+            records are catalogued in the <Link className="underline" href="/research-library/">Research Library</Link>;
+            disputed points are hedged in the text. No citations are invented.
+          </p>
+        </div>
         {related.length > 0 && (
           <section className="mt-14">
             <SectionHead kicker="Further reading" title={`More in ${cat.name}`} />
