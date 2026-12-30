@@ -108,6 +108,15 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
     if (!art) notFound();
     const cat = categoryLabel[art.category] || { name: art.category, href: "/articles/" };
     const related = articles.filter((x) => x.category === art.category && x.slug !== art.slug).slice(0, 3);
+    const usedIds = new Map<string, number>([["questions-answered", 1], ["sources-and-further-reading", 1]]);
+    const headingId = (heading: string) => {
+      const base = heading.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
+        .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "section";
+      const seen = usedIds.get(base) || 0;
+      usedIds.set(base, seen + 1);
+      return seen === 0 ? base : `${base}-${seen + 1}`;
+    };
+    const sectionIds = art.sections.map((s) => headingId(s.heading));
     return (
       <div className={narrow}>
         <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: art.title, description: art.dek, author: { "@type": "Organization", name: site.name }, publisher: { "@type": "Organization", name: site.name }, mainEntityOfPage: `${site.url}/articles/${art.slug}/` }} />
@@ -127,12 +136,20 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
           <span className="text-xs text-[#F4EEE1]/78">Editorial team | Last updated {site.lastUpdated}</span>
         </div>
         <div className="mt-8">{facts([["Era", art.era], ["Region", art.region], ["Section", cat.name], ["Reading time", `${art.readMins} minutes`]])}</div>
-        <nav aria-label="Table of contents" className="card p-6 mt-6">
-          <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-[#C6A15B]">Contents</h2>
-          <ol className="mt-3 grid gap-1.5 text-sm list-decimal list-inside">
-            {art.sections.map((s) => <li key={s.heading}>{s.heading}</li>)}
-            <li>Questions, answered</li><li>Further reading</li>
-          </ol>
+        <nav aria-label="Table of Contents" className="card mt-6 toc-box">
+          <details className="toc-details">
+            <summary className="toc-summary" aria-label="Toggle Table of Contents">
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#C6A15B]">Table of Contents</span>
+              <span className="toc-arrow" aria-hidden="true">&#9662;</span>
+            </summary>
+            <ol className="toc-list mt-3 grid gap-1.5 text-sm list-decimal list-inside">
+              {art.sections.map((s, i) => (
+                <li key={sectionIds[i]}><a className="toc-link" href={`#${sectionIds[i]}`}>{s.heading}</a></li>
+              ))}
+              <li><a className="toc-link" href="#questions-answered">Questions, answered</a></li>
+              <li><a className="toc-link" href="#sources-and-further-reading">Further reading</a></li>
+            </ol>
+          </details>
         </nav>
         <div className="card p-6 mt-6">
           <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-[#C6A15B]">Key facts</h2>
@@ -141,13 +158,13 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
           </ul>
         </div>
         <div className="prose-hist mt-4">
-          {art.sections.map((s) => (
-            <section key={s.heading}><h2>{s.heading}</h2>{s.paragraphs.map((p, i) => <p key={i}>{p}</p>)}</section>
+          {art.sections.map((s, i) => (
+            <section key={sectionIds[i]}><h2 id={sectionIds[i]} className="toc-target">{s.heading}</h2>{s.paragraphs.map((p, j) => <p key={j}>{p}</p>)}</section>
           ))}
         </div>
-        <h2 className="font-display text-3xl mt-12 mb-5">Questions, answered</h2>
+        <h2 id="questions-answered" className="font-display text-3xl mt-12 mb-5 toc-target">Questions, answered</h2>
         <FaqBlock faqs={art.faqs} />
-        <div className="card p-6 mt-8">
+        <div id="sources-and-further-reading" className="card p-6 mt-8 toc-target">
           <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-[#C6A15B]">Sources and further reading</h2>
           {art.sources && art.sources.length > 0 ? (
             <ul className="mt-3 grid gap-2 text-sm">
