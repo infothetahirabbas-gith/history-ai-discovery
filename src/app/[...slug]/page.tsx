@@ -33,9 +33,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const path = `/${slug.join("/")}/`;
   const route = allRoutes().find((r) => r.path === path);
   if (!route) return {};
+  const art = slug[0] === "articles" && slug.length === 2 ? articleBySlug(slug[1]) : undefined;
+  const ogImg = art?.thumbnail?.src || "/og-image.png";
   return {
     title: route.title, description: route.desc, alternates: { canonical: path },
-    openGraph: { title: route.title, description: route.desc, url: `${site.url}${path}`, type: route.type === "article" ? "article" : "website" },
+    openGraph: { title: route.title, description: route.desc, url: `${site.url}${path}`, siteName: site.name, type: route.type === "article" ? "article" : "website", images: [{ url: ogImg, width: 1200, height: 630, alt: art?.thumbnail?.alt || `${site.name}: ${site.headline}` }] },
+    twitter: { card: "summary_large_image", title: route.title, description: route.desc, images: [ogImg] },
+    robots: route.index ? { index: true, follow: true } : { index: false, follow: true },
   };
 }
 
@@ -119,7 +123,9 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
     const sectionIds = art.sections.map((s) => headingId(s.heading));
     return (
       <div className={narrow}>
-        <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: art.title, description: art.dek, author: { "@type": "Organization", name: site.name }, publisher: { "@type": "Organization", name: site.name }, mainEntityOfPage: `${site.url}/articles/${art.slug}/` }} />
+        <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: art.title, description: art.dek, author: { "@type": "Organization", name: site.name }, publisher: { "@type": "Organization", name: site.name }, mainEntityOfPage: `${site.url}/articles/${art.slug}/`, ...(art.datePublished ? { datePublished: art.datePublished } : {}), ...(art.thumbnail ? { image: `${site.url}${art.thumbnail.src}` } : {}) }} />
+        <JsonLd data={{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${site.url}/` }, { "@type": "ListItem", position: 2, name: cat.name, item: `${site.url}${cat.href}` }, { "@type": "ListItem", position: 3, name: art.title, item: `${site.url}/articles/${art.slug}/` }] }} />
+        {art.faqs.length > 0 && <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: art.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }} />}
         <Breadcrumbs items={[{ label: cat.name, href: cat.href }, { label: art.title }]} />
         <div className="flex flex-wrap gap-2 text-[11px] uppercase tracking-wider text-[#E3C888]">
           <span>{cat.name}</span><span aria-hidden="true">|</span><span>{art.era}</span>
@@ -129,7 +135,7 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
         <p className="mt-5 text-lg text-[#F4EEE1]/85 leading-relaxed">{art.dek}</p>
         {art.thumbnail && (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={art.thumbnail.src} alt={art.thumbnail.alt} width={1200} height={630} className="mt-7 w-full h-auto rounded-xl border border-[#C6A15B]/35" />
+          <img src={art.thumbnail.src} alt={art.thumbnail.alt} width={1200} height={630} fetchPriority="high" className="mt-7 w-full h-auto rounded-xl border border-[#C6A15B]/35" />
         )}
         <div className="flex flex-wrap items-center gap-3 mt-6">
           <BookmarkButton href={`/articles/${art.slug}/`} title={art.title} type="Article" />
@@ -523,7 +529,7 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
           {mysteries.map((d) => (
             <article key={d.slug} className="card p-5 flex flex-col gap-3">
               <EvidenceBadge status={mysteryLabel(d)} />
-              <h3 className="font-display text-xl"><Link href={`/mysteries/${d.slug}/`} className="hover:text-[#E3C888]">{d.title}</Link></h3>
+              <h2 className="font-display text-xl"><Link href={`/mysteries/${d.slug}/`} className="hover:text-[#E3C888]">{d.title}</Link></h2>
               <p className="text-sm text-[#F4EEE1]/82">{d.dek}</p>
               <p className="text-xs text-[#F4EEE1]/78 mt-auto">Open: {d.openQuestions[0]}</p>
             </article>))}
@@ -561,7 +567,7 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
           {learningPaths.map((p) => (
             <article key={p.slug} className="card p-5 flex flex-col">
               <div className="text-[11px] uppercase tracking-wider text-[#E3C888]">{p.difficulty} | {p.hours}</div>
-              <h3 className="font-display text-xl mt-2"><Link href={`/learning/${p.slug}/`} className="hover:text-[#E3C888]">{p.name}</Link></h3>
+              <h2 className="font-display text-xl mt-2"><Link href={`/learning/${p.slug}/`} className="hover:text-[#E3C888]">{p.name}</Link></h2>
               <p className="text-sm text-[#F4EEE1]/82 mt-2">{p.desc}</p>
               <span className="text-xs text-[#F4EEE1]/78 mt-auto pt-3">{p.modules.length} modules, local progress</span>
             </article>))}

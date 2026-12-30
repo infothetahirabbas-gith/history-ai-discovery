@@ -14,7 +14,7 @@ import { Assistant, CompareTool, EraFinder, MapExplorer, Quiz, TodayInHistory } 
 
 export const metadata: Metadata = {
   title: `${site.name} | ${site.headline}`,
-  description: site.description,
+  description: "A digital museum, publication, interactive atlas and research library for the entire story of human history, with evidence labelled on every claim.",
   alternates: { canonical: "/" },
 };
 
@@ -128,7 +128,7 @@ export default function Home() {
         </div>
         <div>
           <SectionHead kicker="Era Finder" title="What was happening in year X?" />
-          <EraFinder civilizations={civilizations} events={timeline} />
+          <EraFinder civilizations={civilizations.map((c) => ({ slug: c.slug, name: c.name, period: c.period, startYear: c.startYear, endYear: c.endYear, region: c.region, summary: "", knownFor: [], keySites: [], legacy: "" }))} events={timeline.map((e) => ({ slug: e.slug, year: e.year, yearLabel: e.yearLabel, title: e.title, subject: e.subject, summary: "" }))} />
         </div>
       </section>
 

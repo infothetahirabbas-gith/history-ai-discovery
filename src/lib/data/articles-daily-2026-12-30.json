@@ -42,6 +42,13 @@
     ]
    },
    {
+    "heading": "What the museum record adds",
+    "paragraphs": [
+     "The Metropolitan Museum of Art's Heilbrunn Timeline essay on the rise of Macedon dates Alexander's reign to 336 to 323 BC and describes an eleven-year campaign that took him across the Hellespont in 334 BC, through the Persian empire and Egypt, and into Central Asia as far as the Indus Valley. The Met also notes the army that crossed into Asia numbered some 43,000 infantry and 5,500 cavalry, a useful scale check against inflated ancient figures.",
+     "Geography explains the speed better than genius alone. Alexander moved along coasts, river valleys and existing Persian road and supply systems, taking ports first so the Persian fleet lost its bases. When he died of fever at Babylon in 323 BC, aged thirty-three, there was no settled succession, and his generals divided the empire into successor kingdoms. The empire was therefore a conquest network held together by one person, which is why it fragmented so quickly after his death."
+    ]
+   },
+   {
     "heading": "How should we judge Alexander today?",
     "paragraphs": [
      "Ancient sources such as Arrian, Plutarch and Diodorus wrote centuries after his death, using earlier accounts that are now lost, so every dramatic anecdote needs care. The broad outline of the campaigns is secure. Motives, speeches and private conversations are not. A responsible account separates the documented conquests from the legend that grew around them.",
@@ -77,6 +84,10 @@
    {
     "label": "Encyclopaedia Britannica, Alexander the Great",
     "url": "https://www.britannica.com/biography/Alexander-the-Great"
+   },
+   {
+    "label": "Metropolitan Museum of Art: The Rise of Macedon and the Conquests of Alexander the Great",
+    "url": "https://www.metmuseum.org/essays/the-rise-of-macedonia-and-the-conquests-of-alexander-the-great"
    }
   ]
  },
@@ -123,6 +134,13 @@
     ]
    },
    {
+    "heading": "Reading Tenochtitlan through the museum record",
+    "paragraphs": [
+     "The Metropolitan Museum of Art's Heilbrunn Timeline essay on Tenochtitlan treats the city as both a political capital and a sacred centre built around the Templo Mayor, the great pyramid-temple of the Mexica. That pairing matters: the causeways, canals and chinampa lakebed farms that fed the city were engineering, while the temple precinct at its centre announced who ruled and under which gods.",
+     "The lake setting was the city's strength and its trap. Water protected Tenochtitlan from land attack and made canoe transport cheap, but during the Spanish siege of 1521 the same lake let brigantines cut the causeways and the aqueduct from Chapultepec. Modern Mexico City sits on the drained lakebed, which is why Templo Mayor remains are excavated in the middle of a modern capital and why the ground there still subsides."
+    ]
+   },
+   {
     "heading": "What survives, and what we still argue about",
     "paragraphs": [
      "Excavations of the Templo Mayor since 1978 have revealed layered temple stages, offerings and the great Sun Stone, now in the National Museum of Anthropology. Nahuatl language, food, place names and festivals carry Mexica heritage into modern Mexico, so the civilization did not simply vanish in 1521, even though its state was destroyed.",
@@ -158,6 +176,10 @@
    {
     "label": "World History Encyclopedia, Tenochtitlan",
     "url": "https://www.worldhistory.org/Tenochtitlan/"
+   },
+   {
+    "label": "Metropolitan Museum of Art: Tenochtitlan (Heilbrunn Timeline of Art History)",
+    "url": "https://www.metmuseum.org/essays/tenochtitlan"
    }
   ]
  },
@@ -204,6 +226,13 @@
     ]
    },
    {
+    "heading": "What the Natural History Museum says about Neanderthals",
+    "paragraphs": [
+     "London's Natural History Museum, which holds major Neanderthal fossil material, summarises the current picture plainly: Neanderthals were close human relatives who lived across Europe and western Asia, made tools, used fire and buried their dead, and interbred with early modern humans. Ancient DNA is the evidence that turned interbreeding from speculation into a measured fact, because genomes recovered from Neanderthal bones can be compared directly with living people's genomes.",
+     "That comparison is also why percentages need care. A statement that a population carries a small share of Neanderthal ancestry describes statistical segments of DNA inherited from interbreeding events tens of thousands of years ago, not a simple family tree. Different studies use different reference genomes and methods, so exact figures move as methods improve. The settled point is the existence and rough scale of the ancestry; the precise number for any group should always be quoted with its study and date."
+    ]
+   },
+   {
     "heading": "Limits, ethics and how to read the headlines",
     "paragraphs": [
      "Ancient DNA favours cold, dry places where molecules survive, so the record is geographically uneven. Africa, where human diversity is greatest, preserves ancient DNA poorly in many regions, and researchers work with local partners to build reference data responsibly. Sampling destroys a small part of a rare bone, so museums and descendant communities increasingly have a say in whether and how remains are studied.",
@@ -243,6 +272,10 @@
    {
     "label": "CARTA, Ancient DNA: New Revelations",
     "url": "https://carta.anthropogeny.org/node/330475/registration/abstracts"
+   },
+   {
+    "label": "Natural History Museum: Who were the Neanderthals?",
+    "url": "https://www.nhm.ac.uk/discover/who-were-the-neanderthals.html"
    }
   ]
  },
@@ -289,6 +322,13 @@
     ]
    },
    {
+    "heading": "The object itself, in Athens",
+    "paragraphs": [
+     "The mechanism's fragments are held by the National Archaeological Museum in Athens, which catalogues the Antikythera mechanism in its collection. That custody matters for how claims should be checked: the surviving bronze fragments, recovered from the Antikythera shipwreck in 1900 and 1901, are the primary evidence, and every reconstruction of dials, gears and inscriptions has to answer to those corroded pieces and to CT imaging of their interiors.",
+     "It also explains the pace of research. Because the fragments are fragile and unique, imaging and inscription-reading advance in campaigns, and each campaign can revise the model. A careful reader should therefore date any claim about what the mechanism computed: eclipse prediction, calendar cycles and planetary positions have all been argued from the same fragments with increasing precision. The museum record is the anchor; reconstructions are interpretations built on it."
+    ]
+   },
+   {
     "heading": "Evidence status: what is proven, proposed and unknown",
     "paragraphs": [
      "Proven: the fragments, gear counts, calendar and eclipse dials, and many inscription readings. Proposed: the exact front planet display and the maker's city. Unknown: how many such devices existed, who commissioned this one, and where the missing fragments lie, possibly still on the seabed.",
@@ -328,6 +368,10 @@
    {
     "label": "Smithsonian Magazine, new model research 2021",
     "url": "https://www.smithsonianmag.com/smart-news/new-research-illuminates-how-antikythera-mechanism-first-computer-may-have-functioned-180977257/"
+   },
+   {
+    "label": "National Archaeological Museum, Athens: Antikythera Mechanism",
+    "url": "https://www.namuseum.gr/en/collection/antikythera-mechanism/"
    }
   ]
  },
@@ -374,6 +418,13 @@
     ]
    },
    {
+    "heading": "The archive behind the imagery",
+    "paragraphs": [
+     "The imagery comes from a declassification, not from a purpose-built archaeology satellite. The US Geological Survey's EROS archive records that the first generation of US photo-intelligence satellites, code-named CORONA, ARGON and LANYARD, collected more than 860,000 images of the Earth's surface between 1960 and 1972, and that the material was declassified by Executive Order 12951 in 1995. Original film is held by the US National Archives; duplicate film at the USGS EROS Center is used to produce digital copies.",
+     "Resolution is the other fact that disciplines the claims. USGS mission tables show CORONA ground resolution improving from about 40 feet for KH-1 to about 6 feet for KH-4B, and the images have not been georeferenced, so coordinates must be fitted by researchers. For Mesopotamia that is still transformative: 1960s frames predate much modern irrigation, urban growth and looting, so canal lines, hollow ways and settlement mounds can show in the old film that are invisible on the ground today. AI speeds the search; it does not replace ground verification."
+    ]
+   },
+   {
     "heading": "Limits and what comes next",
     "paragraphs": [
      "The model was tested in one district. Performance will vary with terrain, image quality and site type, and false positives require field checking that costs time and money. Dating a detected mound still needs ceramics, stratigraphy or texts. AI shortens the search. It does not replace the discipline.",
@@ -409,6 +460,10 @@
    {
     "label": "PLOS One 2025, AI-ming backwards, CORONA Mesopotamia study",
     "url": "https://cris.unibo.it/bitstream/11585/1021710/1/journal.pone.0330419.pdf"
+   },
+   {
+    "label": "USGS EROS Archive: Declassified Satellite Imagery 1 (CORONA, ARGON, LANYARD)",
+    "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-declassified-data-declassified-satellite-imagery-1"
    }
   ]
  },
@@ -455,6 +510,13 @@
     ]
    },
    {
+    "heading": "What modern plague science adds",
+    "paragraphs": [
+     "The World Health Organization's plague fact sheet describes plague as a bacterial disease caused by Yersinia pestis, transmitted mainly through flea bites and contact with infected animals, with bubonic, septicaemic and pneumonic forms. That modern clinical picture is the lens historians use when reading fourteenth-century accounts: swellings in the groin and armpit fit bubonic plague, while rapid death with coughing blood fits the pneumonic form.",
+     "The same fact sheet is a reminder that plague did not end in the Middle Ages. Natural foci persist on several continents, and outbreaks still occur where people live close to infected rodent populations. For the Black Death itself, mortality figures should always be given as ranges with a place attached, because survival differed sharply between cities, villages and regions. A single percentage for all of Europe hides more than it explains."
+    ]
+   },
+   {
     "heading": "Why the death toll is given as a range",
     "paragraphs": [
      "Medieval states did not run censuses of the modern kind. Tax lists, manor records and chronicles survive unevenly, and chroniclers exaggerated for effect. Historians reconstruct mortality region by region, which is why estimates run from about 25 million to far higher, and from 30 to 50 percent or more of local populations.",
@@ -498,6 +560,10 @@
    {
     "label": "World History Encyclopedia, Black Death",
     "url": "https://www.worldhistory.org/Black_Death/"
+   },
+   {
+    "label": "World Health Organization: Plague fact sheet",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/plague"
    }
   ]
  },
@@ -544,6 +610,13 @@
     ]
    },
    {
+    "heading": "Evidence you can inspect: coins and portraits",
+    "paragraphs": [
+     "Cleopatra is unusual among ancient rulers because images issued in her own lifetime survive. The British Museum's collection includes a blue glass intaglio portrait identified as Cleopatra VII by the broad, knotted diadem, and its curators note how the hairstyle and diadem, rather than romanticised later imagery, are what support the identification. Coin portraits work the same way: they were official images, struck under her authority, and they show a ruler presenting herself in Greek royal style.",
+     "That evidence cuts against two opposite myths. It does not support the later Roman portrait of a seductress who ruled by charm, and it does not give us a photograph-like likeness either. Sculptural heads once identified as Cleopatra, including a limestone head in the British Museum, are now often reassigned to women of her court who modelled themselves on her image. The honest position is that her coinage and inscriptions are primary evidence, while most famous faces are later interpretation."
+    ]
+   },
+   {
     "heading": "Why Cleopatra still matters",
     "paragraphs": [
      "Her death ended three centuries of Ptolemaic rule and the last independent kingdom of the Hellenistic world. Alexandria remained a great city under Rome, but sovereignty was gone. Cleopatra's afterlife in drama, from Shakespeare to film, says more about later ages than about her, and each era remakes her in its image.",
@@ -583,6 +656,10 @@
    {
     "label": "World History Encyclopedia, Cleopatra VII",
     "url": "https://www.worldhistory.org/Cleopatra_VII/"
+   },
+   {
+    "label": "British Museum: Blue glass intaglio portrait of Cleopatra VII",
+    "url": "https://www.britishmuseum.org/collection/image/473543001"
    }
   ]
  },
@@ -629,6 +706,13 @@
     ]
    },
    {
+    "heading": "UNESCO's framing: routes, not a road",
+    "paragraphs": [
+     "UNESCO's Silk Roads programme deliberately uses the plural: routes, not a single road. Its overview describes a network linking China, Central Asia, South Asia, Persia, Arabia and Europe by land and sea, along which goods moved in relay from market to market rather than end to end with one merchant. Silk travelled west; glass, metalwork, wool, gold and silver travelled east; and religions, technologies, music, crops and diseases travelled both ways.",
+     "The plural framing also fixes the chronology. The network flourished in different centuries under different empires, from Han China and Parthia through the Tang and Abbasid worlds to the Mongol period, and it contracted when sea routes and political fragmentation changed the economics. Dating any claim matters: a practice documented in ninth-century Samarkand cannot simply be projected onto second-century Dunhuang. UNESCO's corridor listings, which protect specific stretches and sites, are a good map of where the evidence physically survives."
+    ]
+   },
+   {
     "heading": "Why the Silk Road faded, and what replaced it",
     "paragraphs": [
      "There was no single closing date. Mongol rule in the 13th and 14th centuries briefly made Eurasian overland travel safer and famous through Marco Polo's account. After the Mongol khanates fragmented, and as sea routes grew cheaper for bulk goods, overland luxury trade declined in relative importance. The Ottoman conquest of Constantinople in 1453 is often used as a symbolic end, but trade through the city continued under new rulers.",
@@ -664,6 +748,10 @@
    {
     "label": "UNESCO Silk Roads corridors, via Wikivoyage summary of the listing",
     "url": "https://en.wikivoyage.org/w/index.php?title=Silk_Road&oldid=5212616"
+   },
+   {
+    "label": "UNESCO: About the Silk Roads",
+    "url": "https://en.unesco.org/silkroad/about-silk-roads"
    }
   ]
  },
@@ -710,6 +798,13 @@
     ]
    },
    {
+    "heading": "The site today, and what it proves",
+    "paragraphs": [
+     "The Colosseum is managed today by the Parco archeologico del Colosseo, the Italian state archaeological park that also covers the Roman Forum and Palatine. Its official material is the right check for practical claims about the monument: the arena floor, the underground hypogeum where animals and scenery were staged, and the seating tiers that sorted spectators by status are all documented from the standing structure and excavation.",
+     "The building itself corrects popular numbers. Capacity estimates derived from seating space are far lower than some ancient literary figures, and the famous naval battles, the naumachiae, belong to the building's earliest phase before the permanent hypogeum made flooding impractical. Gladiator fights, meanwhile, were regulated spectacles with trained professionals, referees and medical care, because a dead fighter was a financial loss to his owner. The archaeology supports a brutal entertainment industry, not a daily massacre."
+    ]
+   },
+   {
     "heading": "Reading the Colosseum honestly today",
     "paragraphs": [
      "The Colosseum is often used as a symbol of Roman engineering genius, which it was, and of Roman cruelty, which it also staged. Both readings are true and neither is complete alone. It was a machine for mass entertainment, imperial legitimacy and public execution, built partly by enslaved labour with war plunder.",
@@ -749,6 +844,10 @@
    {
     "label": "World History Encyclopedia, Colosseum",
     "url": "https://www.worldhistory.org/Colosseum/"
+   },
+   {
+    "label": "Parco archeologico del Colosseo (official site)",
+    "url": "https://colosseo.it/en/"
    }
   ]
  },
@@ -795,6 +894,13 @@
     ]
    },
    {
+    "heading": "A documented case: Beaumaris, Wales",
+    "paragraphs": [
+     "Cadw, the Welsh Government's historic environment service, manages Beaumaris Castle on Anglesey and documents it as begun in 1295 under Edward I, directed by master mason James of St George, and never completed. Cadw's record gives the shape of a major royal project: plans probably made in 1284, work delayed by lack of funds, a substantial workforce in the first years, funding diverted by Edward's invasion of Scotland, and work finally ceasing around 1330 with about 15,000 pounds spent.",
+     "Beaumaris is the perfect case study precisely because it stopped. Its concentric walls within walls show the finished design idea, while its truncated towers show the budget reality. Castle building was seasonal, cash-driven and logistical: stone, lime, timber and food had to arrive by cart and boat, wages had to be paid weekly, and mortar needed frost-free months to cure. When the money moved to another war, the cranes stopped, whatever the plan said."
+    ]
+   },
+   {
     "heading": "Why castles ended",
     "paragraphs": [
      "From the 15th century, effective cannon changed the calculation. High, relatively thin medieval walls shattered under artillery, while low, thick, earth backed ramparts absorbed shot. Fortresses became star shaped artillery platforms, and lords moved into unfortified great houses. Castles that survive today often do so because they became homes, prisons, ruins romanticised by later centuries, or all three in sequence.",
@@ -834,6 +940,10 @@
    {
     "label": "World History Encyclopedia, Medieval Castle",
     "url": "https://www.worldhistory.org/audioplayer/en/1-17024/"
+   },
+   {
+    "label": "Cadw: Beaumaris Castle (Welsh Government)",
+    "url": "https://cadw.gov.wales/visit/places-to-visit/beaumaris-castle"
    }
   ]
  }

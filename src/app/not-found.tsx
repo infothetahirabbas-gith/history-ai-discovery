@@ -1,4 +1,6 @@
 import Link from "next/link";
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Page Not Found", description: "This page does not exist in the History / AI Discovery archive. Try search, the timeline or the homepage instead.", robots: { index: false, follow: true } };
 export default function NotFound() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-24 text-center"><div className="hero-band hero-band-rust">

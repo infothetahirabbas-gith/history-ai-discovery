@@ -32,9 +32,9 @@ export function TimelineExplorer({ events }: { events: TimelineEvent[] }) {
           <li key={t.slug} className="relative pl-8 pb-6">
             <span className="absolute -left-[7px] top-1.5 h-3.5 w-3.5 rounded-full bg-[#C6A15B]" aria-hidden="true" />
             <div className="text-xs uppercase tracking-wider text-[#E3C888]">{t.yearLabel} | {t.subject}</div>
-            <h3 className="font-display text-lg mt-1">
+            <h2 className="font-display text-lg mt-1">
               <Link href={`/events/${t.slug}/`} className="hover:text-[#E3C888]">{t.title}</Link>
-            </h3>
+            </h2>
             <p className="text-sm text-[#F4EEE1]/82">{t.summary}</p>
           </li>
         ))}
@@ -51,7 +51,7 @@ export function EraFinder({ civilizations, events }: { civilizations: Civilizati
   const label = year < 0 ? `${Math.abs(year).toLocaleString("en-GB")} BCE` : year === 0 ? "1 BCE / 1 CE" : `${year} CE`;
   return (
     <div className="card p-6">
-      <h3 className="font-display text-2xl">What was happening in year X?</h3>
+      <h2 className="font-display text-2xl">What was happening in year X?</h2>
       <p className="text-sm text-[#F4EEE1]/82 mt-2">Enter a year. Negative numbers are BCE: -500 means 500 BCE. There is no year zero in the BCE/CE system.</p>
       <div className="flex flex-wrap items-end gap-3 mt-4">
         <label className="text-sm">Year
@@ -62,7 +62,7 @@ export function EraFinder({ civilizations, events }: { civilizations: Civilizati
       </div>
       <div className="grid md:grid-cols-2 gap-6 mt-6">
         <div>
-          <h4 className="font-semibold text-[#E3C888]">Civilizations active then</h4>
+          <h3 className="font-semibold text-[#E3C888]">Civilizations active then</h3>
           {active.length ? (
             <ul className="mt-2 grid gap-2 text-sm">
               {active.map((c) => <li key={c.slug}><Link className="underline decoration-[#C6A15B]/50 hover:text-[#E3C888]" href={`/civilizations/${c.slug}/`}>{c.name}</Link> <span className="text-[#F4EEE1]/78">({c.period})</span></li>)}
@@ -70,7 +70,7 @@ export function EraFinder({ civilizations, events }: { civilizations: Civilizati
           ) : <p className="text-sm text-[#F4EEE1]/82 mt-2">No profiled civilization spans that exact year in our database.</p>}
         </div>
         <div>
-          <h4 className="font-semibold text-[#E3C888]">Timeline events within 300 years</h4>
+          <h3 className="font-semibold text-[#E3C888]">Timeline events within 300 years</h3>
           {near.length ? (
             <ul className="mt-2 grid gap-2 text-sm">
               {near.map((t) => <li key={t.slug}><span className="text-[#E3C888]">{t.yearLabel}</span>: <Link className="underline decoration-[#C6A15B]/50 hover:text-[#E3C888]" href={`/events/${t.slug}/`}>{t.title}</Link></li>)}
@@ -106,7 +106,7 @@ export function DiscoveryExplorer({ discoveries }: { discoveries: Discovery[] })
         {shown.map((d) => (
           <article key={d.slug} className="card p-5">
             <div className="text-[11px] uppercase tracking-wider text-[#E3C888]">{d.evidenceStatus} | {d.yearFound}</div>
-            <h3 className="font-display text-xl mt-2"><Link href={`/discoveries/${d.slug}/`} className="hover:text-[#E3C888]">{d.title}</Link></h3>
+            <h2 className="font-display text-xl mt-2"><Link href={`/discoveries/${d.slug}/`} className="hover:text-[#E3C888]">{d.title}</Link></h2>
             <p className="text-sm text-[#F4EEE1]/82 mt-2">{d.dek}</p>
             <p className="text-xs text-[#F4EEE1]/78 mt-3">{d.location}</p>
           </article>
@@ -128,7 +128,7 @@ export function GlossarySearch({ terms }: { terms: GlossaryTerm[] }) {
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
         {shown.map((t) => (
           <article key={t.slug} className="card p-5">
-            <h3 className="font-display text-lg"><Link href={`/glossary/${t.slug}/`} className="hover:text-[#E3C888]">{t.term}</Link></h3>
+            <h2 className="font-display text-lg"><Link href={`/glossary/${t.slug}/`} className="hover:text-[#E3C888]">{t.term}</Link></h2>
             <p className="text-sm text-[#F4EEE1]/82 mt-2">{t.definition}</p>
           </article>
         ))}
@@ -149,7 +149,7 @@ export function Quiz({ questions }: { questions: QuizQuestion[] }) {
       <ol className="grid gap-6">
         {questions.map((q, i) => (
           <li key={i} className="card p-6">
-            <h3 className="font-display text-xl">{i + 1}. {q.q}</h3>
+            <h2 className="font-display text-xl">{i + 1}. {q.q}</h2>
             <div className="grid gap-2 mt-4 sm:grid-cols-2">
               {q.options.map((o, j) => {
                 const isPicked = picked[i] === j;
@@ -191,7 +191,7 @@ export function DateConverter() {
   const yearsAgo = 2026 - astro;
   return (
     <div className="card p-6">
-      <h3 className="font-display text-2xl">BCE / CE date helper</h3>
+      <h2 className="font-display text-2xl">BCE / CE date helper</h2>
       <p className="text-sm text-[#F4EEE1]/82 mt-2">Convert a historical year to astronomical year numbering and years before 2026. Remember: there is no year zero, 1 BCE is followed by 1 CE.</p>
       <div className="flex flex-wrap gap-3 mt-4 items-end">
         <label className="text-sm">Year
@@ -277,7 +277,7 @@ export function SiteSearch({ items, initial = "" }: { items: SearchItem[]; initi
         {results.map((r) => (
           <article key={r.href} className="card p-5">
             <div className="text-[11px] uppercase tracking-wider text-[#E3C888]">{r.type}</div>
-            <h3 className="font-display text-lg mt-1"><Link href={r.href} className="hover:text-[#E3C888]">{r.title}</Link></h3>
+            <h2 className="font-display text-lg mt-1"><Link href={r.href} className="hover:text-[#E3C888]">{r.title}</Link></h2>
             <p className="text-sm text-[#F4EEE1]/82 mt-1">{r.desc}</p>
           </article>
         ))}
@@ -301,7 +301,7 @@ export function Assistant({ items, mode = "ask" }: { items: SearchItem[]; mode?:
   const top = answer && answer.length ? answer[0] : null;
   return (
     <div className="card p-6">
-      <h3 className="font-display text-2xl">{mode === "explain" ? "Explain History" : mode === "research" ? "Research Assistant" : "Ask History AI"}</h3>
+      <h2 className="font-display text-2xl">{mode === "explain" ? "Explain History" : mode === "research" ? "Research Assistant" : "Ask History AI"}</h2>
       <p className="text-sm text-[#F4EEE1]/82 mt-2">
         Honest status: no AI provider key is connected yet, so answers are structured retrieval over this
         platform&apos;s curated records, with citations to the exact pages used. Nothing is generated or invented.
@@ -316,12 +316,12 @@ export function Assistant({ items, mode = "ask" }: { items: SearchItem[]; mode?:
         top ? (
           <div className="mt-6 grid gap-5">
             <section>
-              <h4 className="text-xs font-bold uppercase tracking-[0.2em] text-[#C6A15B]">Direct answer, from curated records</h4>
+              <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-[#C6A15B]">Direct answer, from curated records</h3>
               <p className="mt-2 text-[#F4EEE1]/90 leading-relaxed">{top.desc}</p>
               <p className="text-sm mt-2">Source: <Link href={top.href} className="underline decoration-[#C6A15B]/60 hover:text-[#E3C888]">{top.title}</Link> <span className="text-[#F4EEE1]/78">({top.type})</span></p>
             </section>
             <section>
-              <h4 className="text-xs font-bold uppercase tracking-[0.2em] text-[#C6A15B]">Evidence and related records</h4>
+              <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-[#C6A15B]">Evidence and related records</h3>
               <ul className="grid gap-3 mt-3">
                 {answer.slice(1).map((r) => (
                   <li key={r.href} className="rounded-lg border border-[#C6A15B]/25 p-4">
@@ -451,9 +451,9 @@ export function KnowledgeGraph({ nodes, edges }: { nodes: GraphNode[]; edges: Gr
         <div className="card p-5">
           {sel ? (<>
             <div className="text-[11px] uppercase tracking-wider text-[#E3C888]">{sel.type}</div>
-            <h3 className="font-display text-2xl mt-1">{sel.label}</h3>
+            <h2 className="font-display text-2xl mt-1">{sel.label}</h2>
             <Link href={sel.href} className="btn-gold mt-4 text-sm">Open page</Link>
-            <h4 className="font-semibold mt-6 mb-2">Relationships ({rels.length})</h4>
+            <h3 className="font-semibold mt-6 mb-2">Relationships ({rels.length})</h3>
             <ul className="grid gap-2 text-sm">
               {rels.map((e, i) => { const other = nodes.find((n) => n.id === (e.from === sel.id ? e.to : e.from)); if (!other) return null;
                 return <li key={i}><span className="text-[#C6A15B]">{e.rel}</span>: <button type="button" className="underline decoration-[#C6A15B]/50" onClick={() => setSelected(other.id)}>{other.label}</button> <span className="text-[#F4EEE1]/78">({other.type})</span></li>; })}
@@ -497,12 +497,12 @@ export function MapExplorer({ places }: { places: Place[] }) {
       {selected && (
         <article className="card p-6 mt-6">
           <div className="text-[11px] uppercase tracking-wider text-[#E3C888]">{selected.country} | {selected.period} | approx. {selected.lat.toFixed(1)}, {selected.lng.toFixed(1)}</div>
-          <h3 className="font-display text-2xl mt-2">{selected.name}</h3>
+          <h2 className="font-display text-2xl mt-2">{selected.name}</h2>
           <p className="text-sm text-[#F4EEE1]/80 mt-2 leading-relaxed">{selected.summary}</p>
           <Link href={`/places/${selected.slug}/`} className="btn-gold mt-4 text-sm">Open place guide</Link>
         </article>
       )}
-      <h3 className="font-display text-2xl mt-10 mb-4">All places (text alternative)</h3>
+      <h2 className="font-display text-2xl mt-10 mb-4">All places (text alternative)</h2>
       <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 text-sm">
         {places.map((p) => (
           <li key={p.slug} className="card p-4">
@@ -542,13 +542,13 @@ export function TodayInHistory({ entries }: { entries: TodayEntry[] }) {
             <li key={i} className="relative pl-8 pb-6">
               <span className="absolute -left-[7px] top-1.5 h-3.5 w-3.5 rounded-full bg-[#C6A15B]" aria-hidden="true" />
               <div className="text-xs uppercase tracking-wider text-[#E3C888] font-mono2">{e.yearLabel} | {e.type}</div>
-              <h3 className="font-display text-xl mt-1">{e.title}</h3>
+              <h2 className="font-display text-xl mt-1">{e.title}</h2>
               <p className="text-sm text-[#F4EEE1]/82 mt-1 leading-relaxed">{e.summary}</p>
             </li>
           ))}
         </ol>
       ) : <p className="text-[#F4EEE1]/82 mt-4">No dated entries in our dataset for {day} {months[month - 1]} yet. That means our records are incomplete for this date, not that nothing happened. Browse {months[month - 1]} below.</p>}
-      <h3 className="font-display text-2xl mt-10 mb-4">All recorded {months[month - 1]} entries ({monthEntries.length})</h3>
+      <h2 className="font-display text-2xl mt-10 mb-4">All recorded {months[month - 1]} entries ({monthEntries.length})</h2>
       <ul className="grid md:grid-cols-2 gap-3 text-sm">
         {monthEntries.map((e, i) => (
           <li key={i} className="card p-4">
@@ -586,7 +586,7 @@ export function SourceExplorer({ sources }: { sources: SourceRecord[] }) {
         {shown.map((s) => (
           <article key={s.slug} className="card p-5">
             <div className="text-[11px] uppercase tracking-wider text-[#E3C888] font-mono2">{s.type} | {s.date} | {s.language}</div>
-            <h3 className="font-display text-xl mt-2"><Link href={`/primary-sources/${s.slug}/`} className="hover:text-[#E3C888]">{s.title}</Link></h3>
+            <h2 className="font-display text-xl mt-2"><Link href={`/primary-sources/${s.slug}/`} className="hover:text-[#E3C888]">{s.title}</Link></h2>
             <p className="text-sm text-[#F4EEE1]/82 mt-2">{s.summary}</p>
             <p className="text-xs text-[#F4EEE1]/78 mt-3">Origin: {s.origin} | Held: {s.holdingInstitution}</p>
           </article>
@@ -666,7 +666,7 @@ export function LearningProgress({ slug, modules }: { slug: string; modules: { t
             <input type="checkbox" checked={done[i]} onChange={() => toggle(i)} className="mt-1.5 h-5 w-5 accent-[#C6A15B]"
               aria-label={`Mark module ${i + 1} complete`} />
             <div>
-              <h3 className="font-display text-xl">Module {i + 1}: {m.title}</h3>
+              <h2 className="font-display text-xl">Module {i + 1}: {m.title}</h2>
               <p className="text-sm text-[#F4EEE1]/82 mt-1">{m.desc}</p>
             </div>
           </li>

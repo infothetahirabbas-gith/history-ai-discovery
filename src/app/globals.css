@@ -244,3 +244,9 @@ table th { color: var(--accent-bright); font-size: 0.78rem; letter-spacing: 0.08
   .card-visual { min-height: 4.1rem; }
   .btn-gold, .btn-ghost { padding: 0.72rem 1.1rem; }
 }
+
+details.faq summary{cursor:pointer;list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq[open] .faq-plus{transform:rotate(45deg)}
+.faq-plus{transition:transform .2s ease;display:inline-block}
+@media(prefers-reduced-motion:reduce){.faq-plus{transition:none}}

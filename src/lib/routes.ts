@@ -4,7 +4,19 @@ import {
   periods, wars, places, sources, learningPaths, topics, mysteries,
 } from "./content";
 
-export type RouteInfo = { path: string; title: string; desc: string; type: string; index: boolean };
+export type RouteInfo = { path: string; title: string; desc: string; type: string; index: boolean; updated?: string };
+const SEO_TITLES: Record<string, string> = {
+  "alexander-the-great-empire": "Alexander the Great: Empire Built in 13 Years",
+  "aztec-civilization-tenochtitlan": "Aztec Civilization and Tenochtitlan, the Lake City",
+  "ancient-dna-explained-neanderthals": "Ancient DNA: What Neanderthal Genomes Reveal",
+  "antikythera-mechanism-ancient-computer": "Antikythera Mechanism: Ancient Greek Computer",
+  "ai-corona-satellite-archaeology-mesopotamia": "AI and Spy Satellites Find Lost Mesopotamian Sites",
+  "black-death-plague-europe": "Black Death: How Plague Remade Medieval Europe",
+  "cleopatra-last-pharaoh-egypt": "Cleopatra VII: Last Pharaoh of Ptolemaic Egypt",
+  "silk-road-explained": "Silk Road Explained: China to Europe Routes",
+  "colosseum-gladiators-rome": "Colosseum and Gladiators: Inside Rome's Arena",
+  "medieval-castles-how-built": "Medieval Castles: How They Were Built",
+};
 
 export function allRoutes(): RouteInfo[] {
   const r: RouteInfo[] = [
@@ -20,7 +32,7 @@ export function allRoutes(): RouteInfo[] {
     }
   }
   for (const p of periods) r.push({ path: `/periods/${p.slug}/`, title: `${p.name} (${p.span}): Overview, Timeline and Civilizations`, desc: p.overview, type: "period", index: true });
-  for (const a of articles) r.push({ path: `/articles/${a.slug}/`, title: a.title, desc: a.dek, type: "article", index: true });
+  for (const a of articles) r.push({ path: `/articles/${a.slug}/`, title: SEO_TITLES[a.slug] || a.title, desc: a.dek, type: "article", index: true, updated: a.datePublished });
   for (const c of civilizations) r.push({ path: `/civilizations/${c.slug}/`, title: `${c.name}: Civilization Profile, Timeline and Legacy`, desc: c.summary, type: "civilization", index: true });
   for (const d of discoveries) r.push({ path: `/discoveries/${d.slug}/`, title: `${d.title}: Discovery, Evidence and Open Questions`, desc: d.dek, type: "discovery", index: true });
   for (const d of mysteries) r.push({ path: `/mysteries/${d.slug}/`, title: `${d.title}: Mystery, Evidence and Interpretations`, desc: d.dek, type: "mystery", index: true });
@@ -40,6 +52,21 @@ export function allRoutes(): RouteInfo[] {
   r.push({ path: "/admin/", title: "Admin Dashboard", desc: "CMS dashboard with real content counts. Database persistence is pending configuration.", type: "admin", index: false });
   const seen = new Map<string, RouteInfo>();
   for (const x of r) if (!seen.has(x.path)) seen.set(x.path, x);
-  return [...seen.values()];
+  const routes = [...seen.values()];
+  const newest = routes.reduce((m, x) => (x.updated && x.updated > m ? x.updated : m), "");
+  for (const x of routes) if ((x.path === "/" || x.path === "/articles/") && newest) x.updated = newest;
+  const counts = new Map<string, number>();
+  for (const x of routes) counts.set(x.desc, (counts.get(x.desc) || 0) + 1);
+  for (const x of routes) {
+    let d = x.desc.trim();
+    const dup = (counts.get(x.desc) || 0) > 1;
+    const limit = dup ? 118 : 170;
+    if (d.length > limit) { const cut = d.slice(0, limit - 3); d = `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:]$/, "")}.`; }
+    if (dup) d = `${d.replace(/\.$/, "")} (${x.path.replace(/\//g, " ").trim()}).`;
+    if (d.length < 70) d = `${d.replace(/\.$/, "")}. Evidence, chronology, key questions and related reading on this site.`;
+    if (d.length > 170) { const cut = d.slice(0, 167); d = `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:]$/, "")}.`; }
+    x.desc = d;
+  }
+  return routes;
 }
 export const indexableRoutes = () => allRoutes().filter((x) => x.index);

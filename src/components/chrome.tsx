@@ -74,7 +74,7 @@ export function Header() {
                     <div className={`grid gap-5 ${item.groups.length > 1 ? "grid-cols-2" : "grid-cols-1"}`}>
                       {item.groups.map((g) => (
                         <div key={g.heading}>
-                          <h3 className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#C6A15B] mb-2">{g.heading}</h3>
+                          <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#C6A15B] mb-2">{g.heading}</p>
                           <ul className="grid gap-0.5">
                             {g.links.map((l) => (
                               <li key={l.href + l.label}>
@@ -141,7 +141,7 @@ export function Header() {
 
 const footCol = (title: string, links: [string, string][]) => (
   <nav aria-label={title}>
-    <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-[#C6A15B] mb-3">{title}</h3>
+    <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#C6A15B] mb-3">{title}</p>
     <ul className="grid gap-2 text-sm">
       {links.map(([label, href]) => <li key={href + label}><Link className="hover:text-[#E3C888]" href={href}>{label}</Link></li>)}
     </ul>

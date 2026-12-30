@@ -44,11 +44,11 @@ export function ArticleCard({ a }: { a: Article }) {
         <Link href={cat.href}>{cat.name}</Link><span aria-hidden="true">|</span>
         <span>{a.era}</span><span aria-hidden="true">|</span><span>{a.readMins} min read</span>
       </div>
-      <h3 className="font-display text-xl leading-snug">
+      <h2 className="font-display text-xl leading-snug">
         <Link href={`/articles/${a.slug}/`} className="card-link hover:text-[#E3C888]">{a.title}</Link>
-      </h3>
+      </h2>
       <p className="text-sm text-[#F4EEE1]/82 leading-relaxed">{a.dek}</p>
-      <Link href={`/articles/${a.slug}/`} className="mt-auto text-sm font-semibold text-[#E3C888]">Read article <span aria-hidden="true">-&gt;</span></Link>
+      <Link href={`/articles/${a.slug}/`} aria-label={`Read article: ${a.title}`} className="mt-auto text-sm font-semibold text-[#E3C888]">Read article <span aria-hidden="true">-&gt;</span></Link>
     </article>
   );
 }
@@ -58,9 +58,9 @@ export function CivilizationCard({ c }: { c: Civilization }) {
     <article className="card p-5 flex flex-col gap-3">
       <CardVisual letter={c.name.charAt(0)} meta={c.period} />
       <div className="text-[11px] uppercase tracking-wider text-[#E3C888] font-mono2">{c.region} | {c.period}</div>
-      <h3 className="font-display text-xl">
+      <h2 className="font-display text-xl">
         <Link href={`/civilizations/${c.slug}/`} className="card-link hover:text-[#E3C888]">{c.name}</Link>
-      </h3>
+      </h2>
       <p className="text-sm text-[#F4EEE1]/82 leading-relaxed">{c.summary}</p>
       <div className="flex flex-wrap gap-1.5 mt-auto">
         {c.knownFor.slice(0, 3).map((k) => <span key={k} className="chip text-[#F4EEE1]/80">{k}</span>)}
@@ -77,9 +77,9 @@ export function DiscoveryCard({ d }: { d: Discovery }) {
         <EvidenceBadge status={d.evidenceStatus} />
         <span className="text-[11px] uppercase tracking-wider text-[#F4EEE1]/78 font-mono2">{d.yearFound} | {d.location}</span>
       </div>
-      <h3 className="font-display text-xl leading-snug">
+      <h2 className="font-display text-xl leading-snug">
         <Link href={`/discoveries/${d.slug}/`} className="card-link hover:text-[#E3C888]">{d.title}</Link>
-      </h3>
+      </h2>
       <p className="text-sm text-[#F4EEE1]/82 leading-relaxed">{d.dek}</p>
       <Link href={`/discoveries/${d.slug}/`} className="mt-auto text-sm font-semibold text-[#E3C888]">Evidence and open questions <span aria-hidden="true">-&gt;</span></Link>
     </article>
@@ -91,9 +91,9 @@ export function PersonCard({ p }: { p: Person }) {
     <article className="card p-5 flex flex-col gap-2">
       <CardVisual letter={p.name.charAt(0)} meta={p.role} />
       <div className="text-[11px] uppercase tracking-wider text-[#E3C888] font-mono2">{p.dates} | {p.role}</div>
-      <h3 className="font-display text-xl">
+      <h2 className="font-display text-xl">
         <Link href={`/people/${p.slug}/`} className="card-link hover:text-[#E3C888]">{p.name}</Link>
-      </h3>
+      </h2>
       <p className="text-sm text-[#F4EEE1]/82 leading-relaxed">{p.summary}</p>
     </article>
   );
@@ -104,9 +104,9 @@ export function WarCard({ w }: { w: War }) {
     <article className="card card-rust p-5 flex flex-col gap-2">
       <CardVisual letter={w.name.charAt(0)} meta={w.dates} tone="card-visual-rust" />
       <div className="text-[11px] uppercase tracking-wider text-[#E3C888] font-mono2">{w.dates}</div>
-      <h3 className="font-display text-xl">
+      <h2 className="font-display text-xl">
         <Link href={`/wars/${w.slug}/`} className="card-link hover:text-[#E3C888]">{w.name}</Link>
-      </h3>
+      </h2>
       <p className="text-sm text-[#F4EEE1]/82 leading-relaxed">{w.summary}</p>
       <p className="text-xs text-[#F4EEE1]/78 mt-auto">{w.sides}</p>
     </article>
@@ -118,9 +118,9 @@ export function PlaceCard({ p }: { p: Place }) {
     <article className="card card-teal p-5 flex flex-col gap-2">
       <CardVisual letter={p.name.charAt(0)} meta={p.period} tone="card-visual-teal" />
       <div className="text-[11px] uppercase tracking-wider text-[#E3C888]">{p.country} | {p.period}</div>
-      <h3 className="font-display text-xl">
+      <h2 className="font-display text-xl">
         <Link href={`/places/${p.slug}/`} className="card-link hover:text-[#E3C888]">{p.name}</Link>
-      </h3>
+      </h2>
       <p className="text-sm text-[#F4EEE1]/82 leading-relaxed">{p.summary}</p>
     </article>
   );
@@ -131,9 +131,9 @@ export function SourceCard({ s }: { s: SourceRecord }) {
     <article className="card p-5 flex flex-col gap-2">
       <CardVisual letter={s.title.charAt(0)} meta={s.type} />
       <div className="text-[11px] uppercase tracking-wider text-[#E3C888] font-mono2">{s.type} | {s.date}</div>
-      <h3 className="font-display text-xl">
+      <h2 className="font-display text-xl">
         <Link href={`/primary-sources/${s.slug}/`} className="card-link hover:text-[#E3C888]">{s.title}</Link>
-      </h3>
+      </h2>
       <p className="text-sm text-[#F4EEE1]/82 leading-relaxed">{s.summary}</p>
       <p className="text-xs text-[#F4EEE1]/78 mt-auto">Held: {s.holdingInstitution}</p>
     </article>
@@ -145,9 +145,9 @@ export function TimelineRow({ t }: { t: TimelineEvent }) {
     <li className="relative pl-8 pb-6">
       <span className="pulse-dot absolute left-0 top-1.5 h-3 w-3 rounded-full bg-[#C6A15B]" aria-hidden="true" />
       <div className="text-xs uppercase tracking-wider text-[#E3C888] font-mono2">{t.yearLabel} | {t.subject}</div>
-      <h3 className="font-display text-lg mt-1">
+      <h2 className="font-display text-lg mt-1">
         <Link href={`/events/${t.slug}/`} className="hover:text-[#E3C888]">{t.title}</Link>
-      </h3>
+      </h2>
       <p className="text-sm text-[#F4EEE1]/82 leading-relaxed">{t.summary}</p>
     </li>
   );
@@ -181,10 +181,10 @@ export function FaqBlock({ faqs }: { faqs: { q: string; a: string }[] }) {
   return (
     <div className="grid gap-4">
       {faqs.map((f) => (
-        <article key={f.q} className="card p-5">
-          <h3 className="font-semibold">{f.q}</h3>
+        <details key={f.q} className="faq card p-5">
+          <summary className="font-semibold flex justify-between gap-4 cursor-pointer" aria-label={`Toggle answer: ${f.q}`}><h3 className="font-semibold inline">{f.q}</h3><span className="faq-plus" aria-hidden="true">+</span></summary>
           <p className="text-sm text-[#F4EEE1]/80 mt-2 leading-relaxed">{f.a}</p>
-        </article>
+        </details>
       ))}
     </div>
   );
