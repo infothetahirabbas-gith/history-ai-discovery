@@ -52,7 +52,7 @@ def draw_motif(d, slug, cx, cy, r):
         for (x, y) in pts:
             d.ellipse([x-11, y-11, x+11, y+11], fill=INK, outline=GOLD_L, width=4)
             d.ellipse([x-3, y-3, x+3, y+3], fill=GOLD)
-    elif "ai-" in s or "satellite" in s or "corona" in s:
+    elif s.startswith("ai-") and "akkadian" not in s or "satellite" in s or "corona" in s:
         for i in range(-3, 4):
             d.line([cx+i*42, cy-130, cx+i*42, cy+130], fill=(70,80,70), width=2)
             d.line([cx-140, cy+i*42, cx+140, cy+i*42], fill=(70,80,70), width=2)
@@ -75,6 +75,73 @@ def draw_motif(d, slug, cx, cy, r):
             d.line([x, cy+110, x, cy+110-h], fill=GOLD, width=5)
             d.ellipse([x-7, cy+103-h, x+7, cy+117-h], fill=RUST)
         d.line([cx-150, cy+110, cx+150, cy+110], fill=GOLD_L, width=4)
+    elif "stonehenge" in s:
+        for x in (cx-130, cx-45, cx+40):
+            d.rectangle([x, cy-40, x+34, cy+115], outline=GOLD, width=5)
+        d.rectangle([cx-145, cy-78, cx+90, cy-42], outline=GOLD_L, width=5)
+        for x in (cx+105,):
+            d.rectangle([x, cy-110, x+34, cy+115], outline=GOLD, width=5)
+        d.line([cx-160, cy+118, cx+160, cy+118], fill=GOLD_L, width=4)
+        d.ellipse([cx-28, cy-150, cx+28, cy-94], outline=GOLD_L, width=4)
+    elif "mali" in s or "mansa" in s:
+        for i,w in enumerate((240,190,140)):
+            y=cy+110-i*55
+            d.polygon([(cx-w//2,y),(cx+w//2,y),(cx+w//2-28,y-48),(cx-w//2+28,y-48)], outline=GOLD, width=5)
+        for x in range(-90,91,45):
+            d.line([cx+x,cy+110,cx+x,cy+72], fill=GOLD_L, width=4)
+        d.ellipse([cx-24,cy-135,cx+24,cy-87], fill=GOLD)
+    elif "lascaux" in s or "cave" in s:
+        d.arc([cx-150,cy-110,cx+150,cy+150],180,360,fill=GOLD,width=6)
+        d.line([cx-150,cy+20,cx-150,cy+115],fill=GOLD,width=6); d.line([cx+150,cy+20,cx+150,cy+115],fill=GOLD,width=6)
+        d.ellipse([cx-85,cy-15,cx+45,cy+55],outline=RUST,width=6)
+        d.polygon([(cx+40,cy-5),(cx+105,cy-38),(cx+88,cy+28)],outline=RUST,width=5)
+        for x in (cx-60,cx+5):
+            d.line([x,cy+52,x-8,cy+100],fill=RUST,width=6)
+        d.arc([cx+70,cy-70,cx+135,cy-5],200,340,fill=GOLD_L,width=5)
+    elif "terracotta" in s:
+        for row in range(2):
+            for i in range(4):
+                x=cx-120+i*64; y=cy-70+row*105
+                d.ellipse([x,y,x+34,y+34],outline=GOLD,width=4)
+                d.rectangle([x-6,y+38,x+40,y+92],outline=GOLD,width=4)
+    elif "akkadian" in s or "cuneiform" in s:
+        d.rounded_rectangle([cx-120,cy-115,cx+120,cy+115],radius=24,outline=GOLD,width=5)
+        for r in range(5):
+            y=cy-78+r*40
+            for i in range(6):
+                x=cx-92+i*32
+                d.polygon([(x,y),(x+20,y+7),(x,y+14)],fill=GOLD_L if (r+i)%2 else TEAL)
+    elif "gutenberg" in s or "printing" in s:
+        d.rectangle([cx-130,cy-95,cx+130,cy+95],outline=GOLD,width=5)
+        d.line([cx,cy-95,cx,cy+95],fill=GOLD,width=4)
+        for r in range(6):
+            y=cy-62+r*24
+            d.line([cx-105,y,cx-22,y],fill=GOLD_L,width=4)
+            d.line([cx+22,y,cx+105,y],fill=GOLD_L,width=4)
+        d.rectangle([cx-150,cy-128,cx+150,cy-105],fill=GOLD)
+    elif "leonardo" in s or "notebook" in s:
+        d.ellipse([cx-105,cy-105,cx+105,cy+105],outline=GOLD,width=4)
+        d.polygon([(cx,cy-135),(cx+125,cy+95),(cx-125,cy+95)],outline=GOLD_L,width=4)
+        d.ellipse([cx-30,cy-55,cx+30,cy+5],outline=TEAL,width=5)
+        d.line([cx-70,cy+60,cx+70,cy+60],fill=GOLD,width=4)
+    elif "great-wall" in s:
+        pts=[(cx-160,cy+70),(cx-95,cy+10),(cx-30,cy+45),(cx+35,cy-25),(cx+100,cy+5),(cx+160,cy-55)]
+        d.line(pts,fill=GOLD,width=9)
+        for x,y in pts[1:-1]:
+            d.rectangle([x-20,y-58,x+20,y+8],outline=GOLD_L,width=5)
+            for t in range(3): d.rectangle([x-20+t*15,y-74,x-9+t*15,y-58],fill=GOLD)
+    elif "moai" in s or "easter" in s:
+        for x,h in [(cx-105,190),(cx-5,230),(cx+95,165)]:
+            d.rounded_rectangle([x-32,cy+115-h,x+32,cy+115],radius=26,outline=GOLD,width=5)
+            d.line([x-18,cy+115-h+52,x+18,cy+115-h+52],fill=GOLD_L,width=5)
+            d.line([x,cy+115-h+58,x,cy+115-h+105],fill=GOLD_L,width=5)
+    elif "constantinople" in s:
+        d.rectangle([cx-150,cy-20,cx+150,cy+115],outline=GOLD,width=5)
+        for x in (cx-150,cx-55,cx+40):
+            d.rectangle([x,cy-95,x+55,cy+115],outline=GOLD,width=5)
+            for t in range(3): d.rectangle([x+t*19,cy-118,x+t*19+11,cy-95],fill=GOLD)
+        d.arc([cx-30,cy+35,cx+30,cy+115],180,360,fill=GOLD_L,width=5)
+        d.ellipse([cx+82,cy-140,cx+128,cy-94],outline=TEAL,width=4)
     else:  # columns / Alexander default H-column motif
         for x in (cx-95, cx+55):
             d.rectangle([x, cy-105, x+40, cy+105], outline=GOLD, width=5)

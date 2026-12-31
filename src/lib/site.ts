@@ -9,7 +9,7 @@ export const site = {
     "A digital museum, premium publication, interactive atlas, research library and AI knowledge engine for the entire story of human history: civilizations, events, people, wars, places, archaeology, discoveries, mysteries and primary sources, with evidence labelled on every claim.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://history-ai-discovery.vercel.app",
   email: "",
-  lastUpdated: "26 December 2026",
+  lastUpdated: "31 December 2026",
 };
 
 export type Sub = { slug: string; name: string; desc: string };
