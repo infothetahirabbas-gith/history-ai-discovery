@@ -25,7 +25,58 @@
     "paragraphs": [
      "After securing Greece, including the destruction of Thebes in 335 BCE as a warning to rebels, Alexander crossed into Asia Minor in 334 BCE. He beat Persian forces at the Granicus River, then defeated King Darius III himself at Issus in 333 BCE. Instead of chasing Darius inland, he secured the eastern Mediterranean coast, taking Tyre after a long siege and then Gaza, so Persia could not use its fleet against Greece.",
      "Egypt accepted him with little fighting in 332 BCE, and he founded Alexandria on the coast, a city that later became one of the great centres of learning in the ancient world. In 331 BCE he met Darius again at Gaugamela in northern Iraq and won decisively. Babylon, Susa and Persepolis opened to him, and when Darius was murdered by his own satrap Bessus in 330 BCE, the Achaemenid Empire was effectively over."
-    ]
+    ],
+    "table": {
+     "caption": "Alexander timeline, 336 to 323 BCE",
+     "headers": [
+      "Date",
+      "Place or event",
+      "Why it mattered"
+     ],
+     "rows": [
+      [
+       "336 BCE",
+       "Alexander becomes king of Macedon",
+       "He inherits Philip II army and the planned Persian campaign"
+      ],
+      [
+       "334 BCE",
+       "Granicus, in Asia Minor",
+       "First victory in Asia opens the coast"
+      ],
+      [
+       "333 BCE",
+       "Issus",
+       "Darius III is defeated in person"
+      ],
+      [
+       "332 BCE",
+       "Tyre, Gaza and Egypt",
+       "The eastern Mediterranean coast and Egypt come under Macedonian control"
+      ],
+      [
+       "331 BCE",
+       "Gaugamela, near modern Mosul",
+       "The main Persian army is routed and Babylon opens its gates"
+      ],
+      [
+       "330 BCE",
+       "Persepolis and the death of Darius III",
+       "The Achaemenid Empire ends as a state"
+      ],
+      [
+       "326 BCE",
+       "Hydaspes, in the Punjab",
+       "Victory over Porus, then the army refuses to march further east"
+      ],
+      [
+       "323 BCE",
+       "Babylon",
+       "Alexander dies aged 32 and the empire has no adult heir"
+      ]
+     ],
+     "note": "Dates follow the standard chronology used in the article sources. BCE means before the common era."
+    }
    },
    {
     "heading": "Central Asia and India: where the empire reached its limit",

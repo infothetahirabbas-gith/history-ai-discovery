@@ -165,7 +165,20 @@ export default async function SlugPage({ params }: { params: Promise<{ slug: str
         </div>
         <div className="prose-hist mt-4">
           {art.sections.map((s, i) => (
-            <section key={sectionIds[i]}><h2 id={sectionIds[i]} className="toc-target">{s.heading}</h2>{s.paragraphs.map((p, j) => <p key={j}>{p}</p>)}</section>
+            <section key={sectionIds[i]}><h2 id={sectionIds[i]} className="toc-target">{s.heading}</h2>{s.paragraphs.map((p, j) => <p key={j}>{p}</p>)}
+              {s.table && (
+                <figure className="my-6">
+                  <div style={{ overflowX: "auto" }}>
+                    <table className="w-full text-sm" style={{ borderCollapse: "collapse", minWidth: 520 }}>
+                      <caption className="text-left font-display font-bold pb-3">{s.table.caption}</caption>
+                      <thead><tr>{s.table.headers.map((h) => <th key={h} scope="col" className="text-left p-3" style={{ borderBottom: "2px solid #C6A15B" }}>{h}</th>)}</tr></thead>
+                      <tbody>{s.table.rows.map((row, ri) => <tr key={ri}>{row.map((cell, ci) => ci === 0 ? <th key={ci} scope="row" className="text-left p-3 align-top" style={{ borderBottom: "1px solid rgba(198,161,91,.35)" }}>{cell}</th> : <td key={ci} className="p-3 align-top" style={{ borderBottom: "1px solid rgba(198,161,91,.35)" }}>{cell}</td>)}</tr>)}</tbody>
+                    </table>
+                  </div>
+                  {s.table.note && <figcaption className="text-sm mt-3 text-[#F4EEE1]/78">{s.table.note}</figcaption>}
+                </figure>
+              )}
+            </section>
           ))}
         </div>
         <h2 id="questions-answered" className="font-display text-3xl mt-12 mb-5 toc-target">Questions, answered</h2>
