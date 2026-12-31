@@ -197,6 +197,54 @@
      "Excavations of the Templo Mayor since 1978 have revealed layered temple stages, offerings and the great Sun Stone, now in the National Museum of Anthropology. Nahuatl language, food, place names and festivals carry Mexica heritage into modern Mexico, so the civilization did not simply vanish in 1521, even though its state was destroyed.",
      "Open questions remain. Population figures for the empire, the exact scale of sacrifice, and how ordinary people experienced Mexica rule are all debated because the surviving sources mix Mexica records, Spanish conqueror accounts and later Indigenous chronicles written under colonial rule. Reading them against each other, rather than trusting any one, is how historians work on this period."
     ]
+   },
+   {
+    "heading": "The lake city by the numbers",
+    "paragraphs": [
+     "Tenochtitlan was founded in 1325 on an island in Lake Texcoco, in the Valley of Mexico, where Mexico City stands today. By the early 1500s it held, by Britannica's estimate, between 100,000 and 200,000 inhabitants, making it one of the largest cities in the world at the time. Its twin city, Tlatelolco, shared the island.",
+     "Engineering kept it alive. Three causeways linked the island to the mainland, north, south and west, interrupted by bridges that could be removed for defence. Aqueducts carried fresh water from springs at Chapultepec. Dikes held back floods and separated salty lake water from fresher water, while chinampa raised fields in the shallows grew food close to the city.",
+     "The fall in 1521 came from combined pressure: Spanish forces, Indigenous allies who opposed Mexica rule, siege, hunger and epidemic disease. The lake itself was later drained under colonial rule, which is why modern Mexico City floods and sinks on the old lakebed. The city's water problem began as its greatest strength."
+    ],
+    "table": {
+     "caption": "Tenochtitlan key facts",
+     "headers": [
+      "Item",
+      "Detail"
+     ],
+     "rows": [
+      [
+       "Founded",
+       "1325, island in Lake Texcoco"
+      ],
+      [
+       "Modern location",
+       "Historic centre of Mexico City, Mexico"
+      ],
+      [
+       "Population, early 1500s",
+       "Estimated 100,000 to 200,000, Britannica"
+      ],
+      [
+       "Causeways",
+       "Three, to north, south and west shores"
+      ],
+      [
+       "Fresh water",
+       "Aqueducts from Chapultepec springs"
+      ],
+      [
+       "Fell",
+       "1521, after siege by Spanish and Indigenous allies"
+      ]
+     ],
+     "note": "Checked 31 December 2026 against Britannica's Mexico City history. Population is a scholarly estimate range, not a census."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "Locality is the Valley of Mexico. The Mexica built within a lake system shared with rival and allied city states, and every causeway, dike and chinampa answered that specific geography. Modern Mexico City inherits the same basin, its floods and its sinking ground."
+    ]
    }
   ],
   "faqs": [
@@ -215,13 +263,22 @@
    {
     "q": "Why did the Aztec Empire fall so fast?",
     "a": "Indigenous alliances against the Mexica, smallpox, siege warfare cutting food and water, and Spanish weapons and horses combined. No single cause explains it."
+   },
+   {
+    "q": "How many people lived in Tenochtitlan?",
+    "a": "Britannica estimates 100,000 to 200,000 inhabitants by the early 16th century, with some scholarly estimates higher. It was among the world's largest cities then."
+   },
+   {
+    "q": "How did Tenochtitlan get fresh water?",
+    "a": "Through aqueducts from the springs at Chapultepec on the western shore, while dikes and causeways managed lake water, floods and transport."
    }
   ],
   "keyTakeaways": [
    "Tenochtitlan, founded by tradition in 1345, held over 200,000 people.",
    "The Triple Alliance of 1428 built a tribute empire across central Mexico.",
    "Chinampa farming and causeways made the lake city possible.",
-   "The city fell on 13 August 1521 after siege, smallpox and Indigenous alliances."
+   "The city fell on 13 August 1521 after siege, smallpox and Indigenous alliances.",
+   "A lake island city of up to 200,000 people, run by hydraulic engineering."
   ],
   "sources": [
    {
@@ -231,6 +288,10 @@
    {
     "label": "Metropolitan Museum of Art: Tenochtitlan (Heilbrunn Timeline of Art History)",
     "url": "https://www.metmuseum.org/essays/tenochtitlan"
+   },
+   {
+    "label": "Britannica, Mexico City history and Tenochtitlan",
+    "url": "https://www.britannica.com/place/Mexico-City/History"
    }
   ]
  },
@@ -481,6 +542,56 @@
      "The model was tested in one district. Performance will vary with terrain, image quality and site type, and false positives require field checking that costs time and money. Dating a detected mound still needs ceramics, stratigraphy or texts. AI shortens the search. It does not replace the discipline.",
      "Expect more archives to be mined this way: aerial photographs, colonial survey maps, museum catalogues and excavation notebooks. The past left more records than any generation of scholars can read manually. Used with verification, AI helps archaeologists decide where to look first, while the evidence standard stays exactly where it always was, on the ground."
     ]
+   },
+   {
+    "heading": "Why 1960s photographs still beat new satellites",
+    "paragraphs": [
+     "CORONA was the United States' first spy satellite programme, running from 1959 to 1972. In 1995, about 800,000 CORONA photographs were declassified for environmental and historical research. For archaeology in Iraq and Syria, their value is timing: they show tells, canals and road networks in the 1960s, before mechanised farming, urban growth and conflict flattened or buried many features.",
+     "Resolution helps too. In ideal conditions CORONA frames can show features as small as about 2 metres. Modern satellites are sharper and revisit daily, but they photograph today's damaged landscape. The old film is a time machine: a mound ploughed flat by 2000 may stand clear in a 1967 frame, with its field systems and hollow ways intact.",
+     "AI adds scale. Models trained on known sites can scan thousands of frames for mound shapes and soil marks, then rank candidates for human review. The output is a shortlist, not a discovery certificate. Each candidate still needs comparison with maps, earlier surveys and, where possible, ground visits under Iraqi heritage authority permits."
+    ],
+    "table": {
+     "caption": "CORONA imagery versus modern satellite imagery for archaeology",
+     "headers": [
+      "Feature",
+      "CORONA, 1960s",
+      "Modern satellites"
+     ],
+     "rows": [
+      [
+       "Landscape shown",
+       "Before much modern destruction",
+       "Today's farmed and built landscape"
+      ],
+      [
+       "Detail",
+       "Features down to about 2 metres, ideal conditions",
+       "Sharper, colour and multispectral"
+      ],
+      [
+       "Coverage",
+       "Fixed archive, some gaps and cloud",
+       "Frequent revisits, taskable"
+      ],
+      [
+       "Cost and access",
+       "Declassified, via USGS EarthExplorer",
+       "Commercial licences for best data"
+      ],
+      [
+       "Best use",
+       "Finding vanished sites and canals",
+       "Monitoring current damage and change"
+      ]
+     ],
+     "note": "Checked 31 December 2026 against Harvard CORONA research summaries. Resolution figures are best case, not every frame."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "Locality is Mesopotamia, mainly modern Iraq and northeastern Syria. Excavation, survey and export are governed by Iraqi and Syrian heritage law, and precise site coordinates are sensitive where looting is active. Research access and permits come from national authorities, not from the satellite archive."
+    ]
    }
   ],
   "faqs": [
@@ -499,13 +610,22 @@
    {
     "q": "Can AI replace archaeologists?",
     "a": "No. AI ranks candidate locations. Archaeologists must verify, date and interpret sites on the ground."
+   },
+   {
+    "q": "When were CORONA photographs declassified?",
+    "a": "In 1995, when about 800,000 photographs from the programme were released for environmental and historical research, with more imagery released later."
+   },
+   {
+    "q": "Why use 1960s photos when modern satellites are sharper?",
+    "a": "Because they show the landscape before decades of farming, building and conflict. Sites flattened since then can still be visible in 1960s frames."
    }
   ],
   "keyTakeaways": [
    "CORONA spy satellite photos from the 1960s preserve vanished landscapes.",
    "A 2025 Bologna model found four unrecorded sites near Abu Ghraib, field confirmed.",
    "Reported test accuracy was about 90 percent in the study area only.",
-   "AI ranks candidates; excavation and dating remain human work."
+   "AI ranks candidates; excavation and dating remain human work.",
+   "Old spy film plus AI finds sites that modern imagery can no longer see."
   ],
   "sources": [
    {
@@ -515,6 +635,10 @@
    {
     "label": "USGS EROS Archive: Declassified Satellite Imagery 1 (CORONA, ARGON, LANYARD)",
     "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-declassified-data-declassified-satellite-imagery-1"
+   },
+   {
+    "label": "Harvard research on CORONA satellite photography",
+    "url": "https://jasonur.scholars.harvard.edu/pages/corona-photography-1"
    }
   ]
  },
@@ -769,6 +893,51 @@
      "There was no single closing date. Mongol rule in the 13th and 14th centuries briefly made Eurasian overland travel safer and famous through Marco Polo's account. After the Mongol khanates fragmented, and as sea routes grew cheaper for bulk goods, overland luxury trade declined in relative importance. The Ottoman conquest of Constantinople in 1453 is often used as a symbolic end, but trade through the city continued under new rulers.",
      "The deeper point is that the Silk Road era connected the Old World into one interacting system long before modern globalisation. Crops, technologies, faiths, art styles and pathogens crossed continents through it. Studying the routes corrects any history that treats China, the Islamic world and Europe as sealed civilisations. They were in conversation for well over a thousand years."
     ]
+   },
+   {
+    "heading": "Distances, corridors and relay trade",
+    "paragraphs": [
+     "UNESCO describes the Silk Roads as an interconnected web, about 7,500 kilometres as the crow flies but more than 35,000 kilometres along specific routes. One inscribed section, the Chang'an to Tian-shan corridor, runs about 5,000 kilometres from Chang'an, modern Xi'an in China, toward Central Asia, with 33 listed sites including trading settlements, passes, posthouses and Buddhist cave temples.",
+     "Goods rarely travelled the whole way with one merchant. High value cargo moved by pack animal and river craft through a string of different merchants, sold and resold at oasis towns. That relay system is why Chinese silk could reach the Roman world while few individuals crossed the continent, and why prices rose with every hand it passed through.",
+     "What moved was more than silk: glass, metalwork, spices, paper, religions, technologies, crops and diseases all travelled the network, in both directions. Routes shifted with war, climate and politics, splitting around deserts and through mountain passes. A single line on a map is a teaching aid, not the historical reality."
+    ],
+    "table": {
+     "caption": "Silk Roads scale, UNESCO figures",
+     "headers": [
+      "Measure",
+      "Figure",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Whole web, as the crow flies",
+       "About 7,500 km",
+       "East to west span of the network"
+      ],
+      [
+       "Whole web, along routes",
+       "More than 35,000 km",
+       "All branches and corridors combined"
+      ],
+      [
+       "Chang'an to Tian-shan corridor",
+       "About 5,000 km",
+       "One UNESCO inscribed section, 33 sites"
+      ],
+      [
+       "Corridor network total",
+       "About 8,700 km",
+       "Branches within that corridor system"
+      ]
+     ],
+     "note": "Checked 31 December 2026 against UNESCO's Silk Roads listing decision. Distances are network measures, not a single road length."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "Locality is a chain of places, not one country: Chang'an and Dunhuang in China, oasis towns across Central Asia, Persia, and ports and cities toward the Mediterranean. Each segment obeyed local rulers, tolls, languages and seasons, which is why the network bent and shifted over centuries."
+    ]
    }
   ],
   "faqs": [
@@ -787,13 +956,22 @@
    {
     "q": "Why did the Silk Road decline?",
     "a": "Political fragmentation after the Mongols and cheaper sea transport reduced overland trade. There was no single closing date."
+   },
+   {
+    "q": "How long was the Silk Road?",
+    "a": "There was no single road. UNESCO puts the web at about 7,500 km as the crow flies and over 35,000 km along its routes; the Chang'an to Tian-shan corridor alone is about 5,000 km."
+   },
+   {
+    "q": "Did merchants travel the whole Silk Road?",
+    "a": "Rarely. Goods moved by relay through a string of merchants and oasis towns, changing hands many times between China and the Mediterranean."
    }
   ],
   "keyTakeaways": [
    "A network of routes, not one road; the name dates to 1877.",
    "Zhang Qian's 138 BCE mission opened Han knowledge of Central Asia.",
    "Goods, Buddhism, technology and disease all travelled the routes.",
-   "UNESCO listed the Chang'an to Tianshan corridor in 2014."
+   "UNESCO listed the Chang'an to Tianshan corridor in 2014.",
+   "A relay network of 35,000 km of routes, not one road with one merchant."
   ],
   "sources": [
    {
@@ -803,6 +981,10 @@
    {
     "label": "UNESCO: About the Silk Roads",
     "url": "https://en.unesco.org/silkroad/about-silk-roads"
+   },
+   {
+    "label": "UNESCO Silk Roads listing decision",
+    "url": "https://whc.unesco.org/en/decisions/6110"
    }
   ]
  },
@@ -957,6 +1139,61 @@
      "From the 15th century, effective cannon changed the calculation. High, relatively thin medieval walls shattered under artillery, while low, thick, earth backed ramparts absorbed shot. Fortresses became star shaped artillery platforms, and lords moved into unfortified great houses. Castles that survive today often do so because they became homes, prisons, ruins romanticised by later centuries, or all three in sequence.",
      "Reading a castle means reading layers: Norman mound, medieval keep, Tudor windows, Civil War damage, Victorian restoration. Each layer is evidence. The building is a document in stone of changing war, wealth and taste, which is why archaeologists record castles as carefully as any excavation."
     ]
+   },
+   {
+    "heading": "Reading a castle: what each part was for",
+    "paragraphs": [
+     "A castle was a fortified home, an office, a treasury and a symbol, not only a fort. The keep held the lord's hall and chambers. The bailey, or courtyard, held kitchens, stables, workshops, storage and a chapel. Walls and towers protected all of it, while a gatehouse controlled the one entrance everyone had to use.",
+     "Defence was layered by design. A ditch or moat slowed attackers. Curtain walls carried wall walks for defenders. Towers projected outward so archers could shoot along the wall face. Arrow slits protected the shooter, and machicolations, openings in the floor of a projecting parapet, let defenders drop objects on men at the wall base. Each feature answers a specific attack.",
+     "Daily life decided sieges as much as stone. A castle with a well, full stores and loyal garrison could hold for months; one without water fell in days. When visiting, read the layers in order: Norman mound, stone keep, later windows cut for comfort, Civil War damage, Victorian restoration. The building is a document of changing war and wealth."
+    ],
+    "table": {
+     "caption": "Castle parts and their jobs",
+     "headers": [
+      "Part",
+      "Job",
+      "What to look for"
+     ],
+     "rows": [
+      [
+       "Keep",
+       "Lord's hall, chambers, last refuge",
+       "Thick walls, few ground floor openings"
+      ],
+      [
+       "Bailey",
+       "Kitchens, stables, workshops, storage",
+       "Courtyard buildings and well"
+      ],
+      [
+       "Curtain wall",
+       "Encloses and protects the site",
+       "Wall walk and parapet on top"
+      ],
+      [
+       "Towers",
+       "Flanking fire along walls",
+       "Projection beyond the wall line"
+      ],
+      [
+       "Gatehouse",
+       "Controls the entrance",
+       "Portcullis grooves, murder holes"
+      ],
+      [
+       "Moat or ditch",
+       "Slows and exposes attackers",
+       "Dry ditch or water filled, by site"
+      ]
+     ],
+     "note": "Checked 31 December 2026. Terms vary by region and period; Welsh, English, French and German castles differ in detail."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "Locality is medieval Europe, with strong regional forms: Edward I's concentric castles in Wales, motte and bailey earthworks across England and France, and hilltop castles in German lands. Building law, labour and materials were local, so a castle in Wales and one in the Rhineland answer different politics."
+    ]
    }
   ],
   "faqs": [
@@ -975,13 +1212,22 @@
    {
     "q": "Why did castles become obsolete?",
     "a": "Gunpowder artillery from the 15th century shattered high medieval walls. Fortresses became low, thick artillery works and lords moved to great houses."
+   },
+   {
+    "q": "What is the difference between a keep and a bailey?",
+    "a": "The keep is the strong tower with the lord's hall and chambers. The bailey is the walled courtyard around it, holding kitchens, stables, workshops and storage."
+   },
+   {
+    "q": "What decided how long a castle could resist a siege?",
+    "a": "Water, food stores and garrison loyalty as much as wall thickness. A castle without a well or full stores could fall in days despite strong walls."
    }
   ],
   "keyTakeaways": [
    "Castles were fortified homes: defence, administration and display.",
    "Motte and bailey castles could rise in weeks; Normans spread them after 1066.",
    "Stone keeps from about 1078 took years and great expense.",
-   "Cannon from the 15th century ended the high walled castle."
+   "Cannon from the 15th century ended the high walled castle.",
+   "Keep, bailey, walls and gatehouse each had a job; water decided sieges."
   ],
   "sources": [
    {

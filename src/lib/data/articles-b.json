@@ -571,7 +571,7 @@
   "title": "AI and the Digitisation of Archives and Manuscripts",
   "category": "ai-and-history",
   "dek": "Handwriting recognition, image enhancement, and searchable text are opening archives to the world, while raising questions about bias, access, and preservation.",
-  "readMins": 7,
+  "readMins": 4,
   "era": "Twenty-first century methods",
   "region": "Global archives and libraries",
   "sections": [
@@ -602,6 +602,61 @@
      "Digital files need active preservation: formats age, storage fails, and a scan is not a substitute for conserving the original. Good archives keep master images, metadata, and checksums, and plan migration, so today's digitisation does not become tomorrow's unreadable format. Historians treat claims like this cautiously, comparing written records, material remains, and later interpretations, and they revise conclusions when stronger evidence appears from excavation, conservation work, or newly published research.",
      "The promise is a more democratic history, where evidence can be checked by anyone with a connection. Realising it needs funding, open standards, honest error rates, and archivists' expertise, with AI as a powerful assistant rather than a replacement for judgement. That is why context matters so much: an object, building, or text means far more when its date, place, makers, and users can be established with reasonable confidence."
     ]
+   },
+   {
+    "heading": "How to judge a digitisation project",
+    "paragraphs": [
+     "A scan is not yet an archive. Judge a project by four tests. First, image quality: can a reader see marginal notes, seals and damage, or only the main text? Second, transcription: handwriting recognition must be checked against the page, because a fluent transcript can silently invent words. Third, metadata: who made the document, where, when, and how did the archive get it? Fourth, preservation: are master files stored in open formats with backups, or only web images?",
+     "Bias hides in selection. Archives digitise what funders, famous names and easy copyright allow, so the searchable past skews toward states, elites and recent centuries. A village tax register in a local language may wait decades while a famous author's letters go online first. Good projects publish their selection rules and their error rates, so researchers know what is missing.",
+     "Access is the final test. A collection locked behind a paywall or a single country's reading room rules helps fewer people than one with clear reuse rights. Where rights allow, open licences let teachers, local historians and family researchers build on the material. Digitisation succeeds when a reader far from the shelf can find, read, cite and trust the document."
+    ],
+    "table": {
+     "caption": "Digitisation quality checks for readers",
+     "headers": [
+      "Check",
+      "Ask this",
+      "Warning sign"
+     ],
+     "rows": [
+      [
+       "Image",
+       "Can I zoom to margins, seals and damage?",
+       "Only small, cropped web images"
+      ],
+      [
+       "Transcription",
+       "Was handwriting recognition human checked?",
+       "Fluent text with no error rate stated"
+      ],
+      [
+       "Metadata",
+       "Creator, place, date and provenance listed?",
+       "Title only, no origin record"
+      ],
+      [
+       "Selection",
+       "Are selection rules published?",
+       "Only famous names digitised, no explanation"
+      ],
+      [
+       "Preservation",
+       "Open formats and backups stated?",
+       "One copy on one website"
+      ],
+      [
+       "Rights",
+       "Can I reuse this, and under what licence?",
+       "No rights statement at all"
+      ]
+     ],
+     "note": "Checked 31 December 2026. Apply these checks to any archive portal before citing a digitised document as evidence."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "Locality decides access. Copyright terms, privacy law for recent records, and language of cataloguing differ by country, and colonial era archives may hold records taken from the places they describe. Check where the original sits, whose law governs reuse, and whether the community of origin has a copy."
+    ]
    }
   ],
   "faqs": [
@@ -616,25 +671,40 @@
    {
     "q": "How can readers check a claim?",
     "a": "Look for a named source, a date, and a method. Claims with no provenance, or that promise a lost secret, deserve extra scepticism."
+   },
+   {
+    "q": "Does digitising a manuscript preserve it?",
+    "a": "Only if master files are kept in open formats with backups and checksums. A website image alone is access, not preservation, and the original still needs conservation."
+   },
+   {
+    "q": "Can AI handwriting transcription be trusted?",
+    "a": "As a draft, yes; as evidence, only after human checking. Models can produce fluent but wrong words, so archives should state error rates and show the page image beside the text."
    }
   ],
   "keyTakeaways": [
    "Scanning without transcription leaves archives unsearchable",
    "Handwriting recognition trains on local collections",
    "Digitisation choices carry bias about whose past counts",
-   "Digital preservation needs active, funded care"
+   "Digital preservation needs active, funded care",
+   "Judge digitisation by image, transcript, metadata, selection, preservation and rights."
   ],
   "thumbnail": {
    "src": "/thumbnails/ai-digitisation-archives-manuscripts.svg",
    "alt": "Brand illustration for AI and the Digitisation of Archives and Manuscripts, gold classical motif and timeline path on an ink background"
-  }
+  },
+  "sources": [
+   {
+    "label": "Ithaca study, Nature 2022, machine reading of inscriptions",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35264762/"
+   }
+  ]
  },
  {
   "slug": "machine-learning-greek-inscriptions-ithaca",
   "title": "Machine Learning and Greek Inscriptions: Ithaca and DeepMind",
   "category": "ai-and-history",
   "dek": "DeepMind's Ithaca model helps restore damaged ancient Greek inscriptions, date them, and attribute them to their place of origin, working alongside historians.",
-  "readMins": 7,
+  "readMins": 4,
   "era": "Inscriptions 700 BCE to 500 CE; model 2022",
   "region": "Ancient Greece and the Aegean",
   "sections": [
@@ -665,6 +735,51 @@
      "The team released code and data resources openly, encouraging similar tools for other scripts and languages, from cuneiform to medieval charters. Each new corpus raises the same questions about training bias, uncertainty display, and credit for the scholars who built the underlying editions. New methods keep changing the picture, so a careful account names its sources, admits uncertainty, and avoids turning a plausible reconstruction into a false certainty for readers.",
      "Ithaca's real lesson is about workflow: machines propose, historians dispose, and both improve. Used transparently, with probabilities shown and editions cited, such tools can speed restoration and dating while leaving interpretation where it belongs, with accountable human scholars. For readers, the useful habit is to ask who produced the evidence, when it was produced, and what other independent lines of evidence support the same conclusion."
     ]
+   },
+   {
+    "heading": "The measured results, in full",
+    "paragraphs": [
+     "Ithaca was published in Nature in March 2022 by researchers including DeepMind and Oxford historians. It was trained on Greek inscriptions dated from 700 BCE to 500 CE, drawn from the Packard Humanities Institute collection. It does three jobs at once: restore missing text, attribute an inscription to its original location, and estimate its date.",
+     "The numbers are the story. Ithaca alone restored damaged text with 62 percent accuracy. Historians working alone scored 25 percent on the same task; historians using Ithaca reached 72 percent. It attributed inscriptions to their original location with 71 percent accuracy and dated them to within less than 30 years of the accepted range. The gain came from collaboration, not replacement.",
+     "Limits are equally clear. The model is wrong roughly a third of the time on restoration, so every suggestion needs a historian's judgement and the stone itself. It also inherits the biases of surviving, published inscriptions, which favour Athens and formal decrees. Used openly, with scores shown, it is a powerful assistant; used as an oracle, it manufactures false certainty."
+    ],
+    "table": {
+     "caption": "Ithaca results, Nature 2022",
+     "headers": [
+      "Task",
+      "Result",
+      "Comparison"
+     ],
+     "rows": [
+      [
+       "Restore damaged text, model alone",
+       "62 percent accuracy",
+       "Historians alone: 25 percent"
+      ],
+      [
+       "Restore damaged text, historians with Ithaca",
+       "72 percent accuracy",
+       "Nearly triple the unaided score"
+      ],
+      [
+       "Attribute original location",
+       "71 percent accuracy",
+       "Across the ancient Greek world"
+      ],
+      [
+       "Date inscriptions",
+       "Within less than 30 years",
+       "Of accepted ground truth ranges"
+      ]
+     ],
+     "note": "Checked 31 December 2026 against the Nature paper abstract, March 2022. Accuracy is on test inscriptions, not a guarantee for any single stone."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "Locality is the evidence. Inscriptions come from specific cities across Greece, the Aegean and the wider Greek speaking world, and dialect, letter forms and formulae vary by place. Ithaca's location attribution works because local habits are real, and a reading that ignores provenance ignores part of the text."
+    ]
    }
   ],
   "faqs": [
@@ -679,25 +794,44 @@
    {
     "q": "What remains unknown?",
     "a": "Everyday voices, exact chronology, and individual motives are frequently the hardest parts to recover, even when monuments or famous objects survive in good condition."
+   },
+   {
+    "q": "How accurate is Ithaca at restoring Greek inscriptions?",
+    "a": "62 percent alone, and historians using it reached 72 percent, up from 25 percent unaided, in the Nature 2022 evaluation. It also located inscriptions with 71 percent accuracy."
+   },
+   {
+    "q": "Does Ithaca replace historians?",
+    "a": "No. The study design is collaborative: the model proposes restorations, dates and locations, and historians judge them against the stone, context and scholarship."
    }
   ],
   "keyTakeaways": [
    "Ithaca restores, dates, and locates Greek inscriptions",
    "Published by DeepMind partners in 2022",
    "Historians plus model beat either alone in tests",
-   "Training bias and missing context limit the tool"
+   "Training bias and missing context limit the tool",
+   "Ithaca plus historians beat either alone: 72 percent against 62 and 25."
   ],
   "thumbnail": {
    "src": "/thumbnails/machine-learning-greek-inscriptions-ithaca.svg",
    "alt": "Brand illustration for Machine Learning and Greek Inscriptions: Ithaca and DeepMind, gold classical motif and timeline path on an ink background"
-  }
+  },
+  "sources": [
+   {
+    "label": "Nature 2022, restoring and attributing ancient texts",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35264762/"
+   },
+   {
+    "label": "University of Oxford on the Ithaca research",
+    "url": "https://ox.ac.uk/news/2022-03-09-oxford-historians-apply-state-art-ai-transform-study-ancient-texts"
+   }
+  ]
  },
  {
   "slug": "satellite-archaeology-looting-detection",
   "title": "Satellite Archaeology and Looting Detection from Orbit",
   "category": "ai-and-history",
   "dek": "Satellite images and machine learning now track looting pits, settlement mounds, and landscape change across regions too large or dangerous to patrol on foot.",
-  "readMins": 7,
+  "readMins": 4,
   "era": "Twenty-first century methods",
   "region": "Middle East, Central Asia, global",
   "sections": [
@@ -728,6 +862,56 @@
      "Local archaeologists and communities remain central: satellite alerts mean little without people who can verify, protect, and interpret sites on the ground. Training and data sharing with heritage authorities in source countries are as important as the algorithms themselves. Local communities and descendant groups also matter in this work, because heritage is not only data. It carries memory, identity, and obligations that researchers should respect.",
      "Orbit has not ended looting, which is driven by demand from collectors and dealers. What it has done is make destruction visible, measurable, and harder to deny, giving historians and prosecutors a record that earlier generations, watching sites vanish unrecorded, never had. Seen in that light, the topic is not a single famous moment but a long chain of decisions, skills, beliefs, and accidents that evidence lets us partly reconstruct."
     ]
+   },
+   {
+    "heading": "From orbit to evidence: how a looting alert is verified",
+    "paragraphs": [
+     "A satellite alert is a lead, not proof. Analysts compare images of the same site over time and flag new pits, tracks or spoil heaps. The change must then be separated from farming, construction, military digging and natural erosion, which can look similar from orbit. Cloud, season and image resolution all limit what can be seen.",
+     "Verification is layered. Older imagery, including declassified 1960s CORONA photographs of the Near East, shows the site before modern damage. Ground teams or local partners confirm fresh digging where access is safe and legal. Only then does the record become useful to heritage authorities, police or courts, with dates attached to each image.",
+     "Publishing locations is itself a risk. Precise coordinates of unguarded sites can guide looters, so responsible projects share exact data with authorities and publish blurred or delayed maps. The goal is protection, not a treasure map. Speed matters too: an alert that arrives a year after digging documents loss, but cannot prevent it."
+    ],
+    "table": {
+     "caption": "Satellite looting detection workflow",
+     "headers": [
+      "Step",
+      "What happens",
+      "Limit"
+     ],
+     "rows": [
+      [
+       "Baseline",
+       "Archive imagery records the site before damage",
+       "Old images may be cloudy or low resolution"
+      ],
+      [
+       "Change detection",
+       "New pits or tracks flagged between passes",
+       "Farming and construction look similar"
+      ],
+      [
+       "Analyst review",
+       "Human checks context, season and land use",
+       "Slow when sites number in thousands"
+      ],
+      [
+       "Ground confirmation",
+       "Local partners verify where safe and legal",
+       "Conflict zones may be unreachable"
+      ],
+      [
+       "Protected reporting",
+       "Exact locations go to authorities only",
+       "Public maps can guide looters"
+      ]
+     ],
+     "note": "Checked 31 December 2026 against Harvard CORONA archaeology research summaries. Satellite data supports, but does not replace, ground verification."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "Locality is legal as well as geographic. Heritage protection, export law and excavation permits are set by the country where the site lies, in Iraq, Syria, Egypt or elsewhere, and satellite evidence must enter that country's system to trigger action. International conventions help, but enforcement is national."
+    ]
    }
   ],
   "faqs": [
@@ -742,18 +926,33 @@
    {
     "q": "Why does this topic still matter?",
     "a": "It shows how societies organised power, belief, work, and knowledge, and it helps readers judge modern claims about the past with better questions."
+   },
+   {
+    "q": "Can satellites prove a site was looted?",
+    "a": "They can date surface change between images, but proof needs analyst review and usually ground confirmation, because farming and construction can mimic looting pits."
+   },
+   {
+    "q": "Why are exact site locations not published?",
+    "a": "Precise coordinates of unguarded sites can direct looters to them. Responsible projects give exact data to heritage authorities and publish only general locations."
    }
   ],
   "keyTakeaways": [
    "Satellite time series reveal looting pits and damage",
    "Machine learning scans archives for candidate sites",
    "CORONA spy photos show lost landscapes",
-   "Precise locations must be guarded from looters"
+   "Precise locations must be guarded from looters",
+   "An orbit alert becomes evidence only after analyst review and protected reporting."
   ],
   "thumbnail": {
    "src": "/thumbnails/satellite-archaeology-looting-detection.svg",
    "alt": "Brand illustration for Satellite Archaeology and Looting Detection from Orbit, gold classical motif and timeline path on an ink background"
-  }
+  },
+  "sources": [
+   {
+    "label": "Harvard research on CORONA satellite photography in archaeology",
+    "url": "https://jasonur.scholars.harvard.edu/pages/corona-photography-1"
+   }
+  ]
  },
  {
   "slug": "how-historians-judge-evidence",

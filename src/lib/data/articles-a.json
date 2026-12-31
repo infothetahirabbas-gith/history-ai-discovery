@@ -130,7 +130,7 @@
   "title": "The Indus Valley Civilization: Cities Without Palaces",
   "category": "civilizations",
   "dek": "Planned streets, drains, and standard weights in Mohenjo-daro and Harappa reveal a sophisticated Bronze Age society whose script we still cannot read.",
-  "readMins": 8,
+  "readMins": 4,
   "era": "About 3300 to 1300 BCE",
   "region": "South Asia, Indus basin",
   "sections": [
@@ -161,6 +161,56 @@
      "From about 1900 BCE the great cities declined, with populations dispersing into smaller settlements, especially eastward. Shifting rivers, weakening monsoon rains, and changing trade are all proposed causes, and most researchers now favour a combination rather than invasion or a single catastrophe. For readers, the useful habit is to ask who produced the evidence, when it was produced, and what other independent lines of evidence support the same conclusion.",
      "The Indus script, found mainly on seals in short inscriptions, remains undeciphered, so we cannot yet hear this civilisation in its own words. That silence is a warning against confident claims: the cities are eloquent, but their language, beliefs, and rulers are still largely unknown. None of this makes the past unknowable. It means knowledge grows in layers, as fieldwork, laboratory analysis, and close reading test older ideas against fresh material."
     ]
+   },
+   {
+    "heading": "The cities by the numbers",
+    "paragraphs": [
+     "The mature Harappan phase, about 2600 to 1900 BCE, is the urban peak. More than a thousand settlements are known across the Indus and Ghaggar-Hakra river systems, in what is now Pakistan and northwestern India. The largest centres, including Mohenjo-daro in Sindh and Harappa in Punjab, held tens of thousands of people, with published estimates for Mohenjo-daro commonly in the 35,000 to 41,000 range.",
+     "Standardisation is the striking fact. Bricks follow a consistent ratio, weights follow a shared system, and streets and drains were planned before houses filled the blocks. Mohenjo-daro's Great Bath, a waterproofed tank, shows civic building without a palace or royal tomb beside it. That absence is evidence too: power here may have been organised differently from Egypt or Mesopotamia.",
+     "The script remains undeciphered, with most inscriptions only a few signs long, mainly on seals. Without readable texts, names of rulers, laws and beliefs stay out of reach. Decline after about 1900 BCE was gradual and regional, with cities shrinking and settlement shifting, not a single invasion or catastrophe that the evidence supports."
+    ],
+    "table": {
+     "caption": "Major Indus cities and what is known",
+     "headers": [
+      "City",
+      "Modern locality",
+      "Known for"
+     ],
+     "rows": [
+      [
+       "Mohenjo-daro",
+       "Sindh, Pakistan, Indus River",
+       "Great Bath, planned streets, UNESCO site since 1980"
+      ],
+      [
+       "Harappa",
+       "Punjab, Pakistan, Ravi River",
+       "Type site that named the civilisation"
+      ],
+      [
+       "Dholavira",
+       "Gujarat, India, Rann of Kutch",
+       "Stone reservoirs, UNESCO site since 2021"
+      ],
+      [
+       "Lothal",
+       "Gujarat, India, Gulf of Khambhat",
+       "Dockyard and bead making, maritime trade"
+      ],
+      [
+       "Rakhigarhi",
+       "Haryana, India",
+       "One of the largest known Indus sites"
+      ]
+     ],
+     "note": "Checked 31 December 2026. Population figures are estimates from site area and housing density, not census counts."
+    }
+   },
+   {
+    "heading": "Where this applies: locality",
+    "paragraphs": [
+     "Locality spans two modern countries. Mohenjo-daro and Harappa lie in Pakistan; Dholavira, Lothal and Rakhigarhi lie in India. Heritage law, site access and museum collections follow each country, while the ancient culture itself crossed today's border without noticing it."
+    ]
    }
   ],
   "faqs": [
@@ -175,18 +225,33 @@
    {
     "q": "How can readers check a claim?",
     "a": "Look for a named source, a date, and a method. Claims with no provenance, or that promise a lost secret, deserve extra scepticism."
+   },
+   {
+    "q": "When did the Indus Valley civilisation peak?",
+    "a": "Its mature urban phase ran about 2600 to 1900 BCE, within a longer tradition from about 3300 to 1300 BCE across the Indus and Ghaggar-Hakra basins."
+   },
+   {
+    "q": "Why can we not read Indus writing?",
+    "a": "Inscriptions are short, mostly on seals, and no bilingual text like the Rosetta Stone exists to anchor the signs. Without that key, proposed readings cannot be verified."
    }
   ],
   "keyTakeaways": [
    "Harappa and Mohenjo-daro were large planned cities",
    "Drains, wells, and standard weights show strong organisation",
    "No clear palaces or kings have been identified",
-   "The Indus script remains undeciphered"
+   "The Indus script remains undeciphered",
+   "Planned cities, standard weights, no palaces, and a script still unread."
   ],
   "thumbnail": {
    "src": "/thumbnails/indus-valley-civilization.svg",
    "alt": "Brand illustration for The Indus Valley Civilization: Cities Without Palaces, gold classical motif and timeline path on an ink background"
-  }
+  },
+  "sources": [
+   {
+    "label": "Indus Valley civilisation overview",
+    "url": "https://en.wikipedia.org/wiki/Harappan_civilisation"
+   }
+  ]
  },
  {
   "slug": "mesopotamia-and-cuneiform",
